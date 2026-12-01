@@ -1,0 +1,2795 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>八字紫微深度报告 · 壬子癸卯乙未戊子</title>
+<style>
+  :root{
+    --bg:#faf8f4;--card:#fff;--ink:#2b2b2b;--muted:#777;--red:#b8352c;
+    --gold:#b8860b;--line:#e5ddd0;--nav:#2f2a26;--nav-ink:#e8e0d2;
+    --accent-bg:#fdf3e7;--green:#2d6a2d;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",sans-serif;line-height:1.85;font-size:15px}
+  .layout{display:flex;min-height:100vh}
+  /* 侧边栏 */
+  aside{width:270px;background:var(--nav);color:var(--nav-ink);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;padding:22px 0;z-index:10}
+  aside .brand{padding:0 20px 18px;border-bottom:1px solid #4a423a;margin-bottom:12px}
+  aside .brand h1{font-size:18px;color:#f0e6d2;letter-spacing:1px}
+  aside .brand p{font-size:11px;color:#a89e8e;margin-top:6px;line-height:1.6}
+  .tabbar{display:flex;gap:6px;padding:12px 16px}
+  .tabbar button{flex:1;padding:9px 4px;background:#4a423a;color:var(--nav-ink);border:none;border-radius:6px;cursor:pointer;font-size:13px;font-family:inherit}
+  .tabbar button.active{background:var(--red);color:#fff}
+  .toc{padding:6px 0}
+  .toc a{display:block;padding:6px 20px;color:var(--nav-ink);text-decoration:none;font-size:13px;border-left:3px solid transparent}
+  .toc a:hover{background:#3d372f;color:#fff}
+  .toc .toc-h1{font-weight:600;color:#f0c96b;margin-top:8px}
+  .toc .toc-h2{padding-left:32px;font-size:12px;color:#b9ae9c}
+  /* 主内容 */
+  main{margin-left:270px;flex:1;padding:32px 40px 80px;max-width:1100px}
+  .panel{display:none}
+  .panel.active{display:block}
+  .hero{background:linear-gradient(135deg,#fdf3e7,#f5eadd);border:1px solid var(--line);border-radius:12px;padding:26px 30px;margin-bottom:28px}
+  .hero h1{font-size:26px;color:var(--red);letter-spacing:2px;margin-bottom:8px}
+  .hero .meta{color:var(--muted);font-size:13px}
+  .hero .verified{background:#eaf5ea;border:1px solid #b8d8b8;color:#2d6a2d;border-radius:8px;padding:10px 14px;margin-top:14px;font-size:13px}
+  /* markdown 内容 */
+  .content h1{font-size:23px;color:var(--red);margin:34px 0 16px;padding-bottom:10px;border-bottom:2px solid var(--line)}
+  .content h2{font-size:19px;color:#8a6500;margin:26px 0 12px;padding-left:12px;border-left:4px solid var(--gold)}
+  .content h3{font-size:16px;color:var(--red);margin:20px 0 10px}
+  .content p{margin:10px 0}
+  .content table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px;background:var(--card);border-radius:8px;overflow:hidden}
+  .content th{background:#f5efe3;color:#6b5a2a;font-weight:600;padding:9px 11px;border:1px solid var(--line);text-align:left}
+  .content td{padding:9px 11px;border:1px solid var(--line);vertical-align:top}
+  .content tr:nth-child(even) td{background:#fcfaf6}
+  .content blockquote{background:#f7f4ec;border-left:3px solid var(--gold);padding:12px 16px;margin:14px 0;color:#5a5240;border-radius:0 6px 6px 0}
+  .content ul,.content ol{margin:10px 0 10px 26px}
+  .content li{margin:5px 0}
+  .content code{background:#f0ebe1;padding:2px 6px;border-radius:4px;font-size:13px}
+  .content strong{color:#8a2e28}
+  .content hr{border:none;border-top:1px dashed var(--line);margin:28px 0}
+  footer{text-align:center;color:var(--muted);font-size:12px;margin-top:40px}
+  .disclaimer{background:#fff8f0;border:1px dashed var(--gold);border-radius:8px;padding:12px 16px;font-size:12px;color:#8a7a5a;margin-top:30px}
+  @media(max-width:900px){aside{width:100%;position:static;height:auto}.toc{display:none}main{margin-left:0;padding:20px}}
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside>
+    <div class="brand">
+      <h1>命 理 深 度 报 告</h1>
+      <p>壬子 癸卯 乙未 戊子（男）<br>1972-03-05 23:45 · WorkBuddy 整理</p>
+    </div>
+    <div class="tabbar">
+      <button id="tab-b" class="active" onclick="switchTab('b')">八字深度</button>
+      <button id="tab-z" onclick="switchTab('z')">紫微深度</button>
+    </div>
+    <div class="toc" id="toc-b"><a class="toc-h1" href="#_1">八字深度分析：壬子 癸卯 乙未 戊子（男）</a>
+<a class="toc-h2" href="#_2">目录</a>
+<a class="toc-h1" href="#_3">第一部分 命局基础</a>
+<a class="toc-h2" href="#11">1.1 四柱全景</a>
+<a class="toc-h2" href="#12">1.2 夜子时的命理意义（关键）</a>
+<a class="toc-h2" href="#13">1.3 五行量化分布</a>
+<a class="toc-h1" href="#_4">第二部分 旺衰与格局</a>
+<a class="toc-h2" href="#21">2.1 日主旺衰四维度细论</a>
+<a class="toc-h2" href="#22">2.2 格局判定</a>
+<a class="toc-h1" href="#_8">第三部分 用神与调候</a>
+<a class="toc-h2" href="#31">3.1 用神选取（三维度）</a>
+<a class="toc-h2" href="#32">3.2 用神优先级</a>
+<a class="toc-h2" href="#33">3.3 调候专论（《穷通宝鉴》视角）</a>
+<a class="toc-h2" href="#34">3.4 病药关系图解</a>
+<a class="toc-h1" href="#_9">第四部分 干支关系网</a>
+<a class="toc-h2" href="#41">4.1 天干关系</a>
+<a class="toc-h2" href="#42">4.2 地支关系</a>
+<a class="toc-h2" href="#43">4.3 刑冲合害的综合效应</a>
+<a class="toc-h1" href="#_10">第五部分 神煞系统</a>
+<a class="toc-h2" href="#51">5.1 主要神煞</a>
+<a class="toc-h2" href="#52">5.2 神煞综合解读</a>
+<a class="toc-h1" href="#_11">第六部分 十神全解</a>
+<a class="toc-h2" href="#61">6.1 印星（水）— 命局最旺之力</a>
+<a class="toc-h2" href="#62">6.2 比劫（木）— 自我与主见</a>
+<a class="toc-h2" href="#63">6.3 财星（土）— 命局的关键用神</a>
+<a class="toc-h2" href="#64">6.4 食伤（火）— 才华的出口</a>
+<a class="toc-h2" href="#65">6.5 官杀（金）— 命局最缺之物</a>
+<a class="toc-h1" href="#_12">第七部分 六亲专题</a>
+<a class="toc-h2" href="#71">7.1 父母（印星为用，亦为忌）</a>
+<a class="toc-h2" href="#72">7.2 兄弟姐妹（比劫）</a>
+<a class="toc-h2" href="#73">7.3 婚姻配偶（财为妻，日支为配偶宫）</a>
+<a class="toc-h2" href="#74">7.4 子女（食伤/官杀）</a>
+<a class="toc-h2" href="#75">7.5 朋友社交</a>
+<a class="toc-h1" href="#_13">第八部分 性格心理画像</a>
+<a class="toc-h2" href="#81">8.1 优势特质</a>
+<a class="toc-h2" href="#82">8.2 需注意的倾向</a>
+<a class="toc-h2" href="#83">8.3 人格关键词</a>
+<a class="toc-h1" href="#_14">第九部分 事业·财富·婚姻·健康专题</a>
+<a class="toc-h2" href="#91">9.1 事业</a>
+<a class="toc-h2" href="#92">9.2 财富</a>
+<a class="toc-h2" href="#93">9.3 婚姻感情</a>
+<a class="toc-h2" href="#94">9.4 健康（传统命理视角，非医学建议）</a>
+<a class="toc-h1" href="#_18">第十部分 大运流年</a>
+<a class="toc-h2" href="#101">10.1 大运排定</a>
+<a class="toc-h2" href="#102-20262031">10.2 流年详表（2026–2031）</a>
+<a class="toc-h1" href="#_20">第十一部分 结构化总结</a>
+<a class="toc-h2" href="#111">11.1 命局一句话</a>
+<a class="toc-h2" href="#112">11.2 核心参数表</a>
+<a class="toc-h2" href="#113">11.3 行动建议（命理视角）</a></div>
+    <div class="toc" id="toc-z" style="display:none"><a class="toc-h1" href="#1972-03-05-2345">紫微斗数深度分析：1972-03-05 23:45（男）</a>
+<a class="toc-h2" href="#_1">目录</a>
+<a class="toc-h1" href="#_2">第一部分 命盘总览</a>
+<a class="toc-h2" href="#11">1.1 基本信息</a>
+<a class="toc-h2" href="#12">1.2 十二宫总表</a>
+<a class="toc-h2" href="#13">1.3 宫位三方四正索引</a>
+<a class="toc-h1" href="#_3">第二部分 命宫与身宫深解</a>
+<a class="toc-h2" href="#21">2.1 命宫主星：贪狼[平]</a>
+<a class="toc-h2" href="#22">2.2 同宫星曜</a>
+<a class="toc-h2" href="#23">2.3 命宫杂曜</a>
+<a class="toc-h2" href="#24">2.4 身宫</a>
+<a class="toc-h1" href="#_4">第三部分 十二宫逐宫详解</a>
+<a class="toc-h2" href="#31">3.1 命宫（壬寅）— 贪狼[平] + 火星[庙] + 天马</a>
+<a class="toc-h2" href="#32">3.2 父母宫（癸卯）— 天机[旺] + 巨门[庙] + 天魁</a>
+<a class="toc-h2" href="#33">3.3 福德宫（甲辰）— 紫微[得]化权 + 天相[得] + 左辅化科 + 文曲[得]</a>
+<a class="toc-h2" href="#34">3.4 田宅宫（乙巳）— 天梁[陷]化禄 + 天钺</a>
+<a class="toc-h2" href="#35">3.5 官禄宫（丙午）— 七杀[旺]</a>
+<a class="toc-h2" href="#36">3.6 交友宫（丁未）— 空宫</a>
+<a class="toc-h2" href="#37">3.7 迁移宫（戊申）— 廉贞[庙]</a>
+<a class="toc-h2" href="#38">3.8 疾厄宫（己酉）— 空宫</a>
+<a class="toc-h2" href="#39">3.9 财帛宫（庚戌）— 破军[旺] + 铃星[庙] + 陀罗[庙] + 右弼 + 文昌[陷]</a>
+<a class="toc-h2" href="#310">3.10 子女宫（辛亥）— 天同[庙] + 禄存 + 地空 + 地劫</a>
+<a class="toc-h2" href="#311">3.11 夫妻宫（壬子）— 武曲[旺]化忌 + 天府[庙] + 擎羊[陷]</a>
+<a class="toc-h2" href="#312">3.12 兄弟宫（癸丑）— 太阳[不] + 太阴[庙]</a>
+<a class="toc-h1" href="#_5">第四部分 四化飞星分析</a>
+<a class="toc-h2" href="#41">4.1 本命四化（壬年）</a>
+<a class="toc-h2" href="#42-20262035">4.2 大限四化（丁未大限，2026–2035前后）</a>
+<a class="toc-h1" href="#_6">第五部分 格局体系</a>
+<a class="toc-h2" href="#51">5.1 核心格局</a>
+<a class="toc-h2" href="#52">5.2 格局综合评价</a>
+<a class="toc-h1" href="#_10">第六部分 大限走势</a>
+<a class="toc-h2" href="#61-4">6.1 大限划分（金四局，阳男顺行，命宫寅起运4岁）</a>
+<a class="toc-h2" href="#62-5463">6.2 当前大限（54–63岁，丁未）专项</a>
+<a class="toc-h2" href="#63">6.3 大限与八字大运的呼应</a>
+<a class="toc-h1" href="#20262031">第七部分 近年流年（2026–2031）</a>
+<a class="toc-h2" href="#71-2026-54">7.1 2026 丙午年（54岁）</a>
+<a class="toc-h2" href="#72-2027-55">7.2 2027 丁未年（55岁）</a>
+<a class="toc-h2" href="#73-2028-56">7.3 2028 戊申年（56岁）</a>
+<a class="toc-h2" href="#74-2029-57">7.4 2029 己酉年（57岁）</a>
+<a class="toc-h2" href="#75-2030-58">7.5 2030 庚戌年（58岁）</a>
+<a class="toc-h2" href="#76-2031-59">7.6 2031 辛亥年（59岁）</a>
+<a class="toc-h2" href="#77">7.7 流年策略总表</a>
+<a class="toc-h1" href="#_11">第八部分 综合结论</a>
+<a class="toc-h2" href="#81">8.1 命盘一句话</a>
+<a class="toc-h2" href="#82">8.2 核心参数表</a>
+<a class="toc-h2" href="#83">8.3 与八字合参的四点印证</a>
+<a class="toc-h2" href="#84">8.4 行动建议（紫微视角）</a></div>
+  </aside>
+  <main>
+    <div class="hero">
+      <h1>八字 · 紫微斗数 深度合参报告</h1>
+      <div class="meta">公历 1972年3月5日 23:45（夜子时）· 农历正月二十 · 生肖鼠 · 双鱼座 · 分析日期 2026-12-01</div>
+      <div class="verified">✅ <b>八字校验通过</b>：万年历实排与「壬子 癸卯 乙未 戊子」完全一致。惊蛰 3/5 19:28 交接故月柱癸卯；23–24点夜子时日柱记当日乙未、时柱按次日丙申日起戊子。</div>
+    </div>
+    <div class="panel active" id="panel-b"><div class="content"><h1 id="_1">八字深度分析：壬子 癸卯 乙未 戊子（男）</h1>
+<blockquote>
+<p>公历 1972-03-05 23:45（夜子时）· 农历正月二十 · 生肖鼠 · 双鱼座
+分析日期：2026-12-01 · 工具：lunar_python 万年历
+<strong>声明</strong>：本文为传统术数文化的学术性结构分析，供文化研究参考，不构成对本人性格、运势的确定性判断，不用于医疗、法律、投资等重大决策。</p>
+</blockquote>
+<hr />
+<h2 id="_2">目录</h2>
+<ul>
+<li><a href="#第一部分命局基础">第一部分 命局基础</a></li>
+<li><a href="#第二部分旺衰与格局">第二部分 旺衰与格局</a></li>
+<li><a href="#第三部分用神与调候">第三部分 用神与调候</a></li>
+<li><a href="#第四部分干支关系网">第四部分 干支关系网</a></li>
+<li><a href="#第五部分神煞系统">第五部分 神煞系统</a></li>
+<li><a href="#第六部分十神全解">第六部分 十神全解</a></li>
+<li><a href="#第七部分六亲专题">第七部分 六亲专题</a></li>
+<li><a href="#第八部分性格心理画像">第八部分 性格心理画像</a></li>
+<li><a href="#第九部分事业财富婚姻健康专题">第九部分 事业·财富·婚姻·健康专题</a></li>
+<li><a href="#第十部分大运流年">第十部分 大运流年</a></li>
+<li><a href="#第十一部分结构化总结">第十一部分 结构化总结</a></li>
+</ul>
+<hr />
+<h1 id="_3">第一部分 命局基础</h1>
+<h2 id="11">1.1 四柱全景</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><strong>年柱</strong></th>
+<th><strong>月柱</strong></th>
+<th><strong>日柱</strong></th>
+<th><strong>时柱</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>天干</strong></td>
+<td>壬（阳水）</td>
+<td>癸（阴水）</td>
+<td><strong>乙（阴木）· 日主</strong></td>
+<td>戊（阳土）</td>
+</tr>
+<tr>
+<td><strong>天干十神</strong></td>
+<td>正印</td>
+<td>偏印</td>
+<td>—</td>
+<td>正财</td>
+</tr>
+<tr>
+<td><strong>地支</strong></td>
+<td>子（阳水）</td>
+<td>卯（阴木）</td>
+<td>未（阴土）</td>
+<td>子（阳水）</td>
+</tr>
+<tr>
+<td><strong>地支藏干</strong></td>
+<td>癸</td>
+<td>乙</td>
+<td>己（本气）、丁（中气）、乙（余气）</td>
+<td>癸</td>
+</tr>
+<tr>
+<td><strong>藏干十神</strong></td>
+<td>偏印</td>
+<td>比肩</td>
+<td>偏财、食神、比肩</td>
+<td>偏印</td>
+</tr>
+<tr>
+<td><strong>纳音</strong></td>
+<td>桑柘木</td>
+<td>金箔金</td>
+<td>沙中金</td>
+<td>霹雳火</td>
+</tr>
+<tr>
+<td><strong>十二长生（日主视角）</strong></td>
+<td>病</td>
+<td>临官（禄）</td>
+<td>养</td>
+<td>病</td>
+</tr>
+<tr>
+<td><strong>旬空</strong></td>
+<td>—</td>
+<td>—</td>
+<td>辰巳（日旬空）</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>日主</strong>：乙木（阴木，花草、藤蔓、柔木之象）
+<strong>月令</strong>：卯木（仲春二月，木之禄地，当令而旺）
+<strong>生肖</strong>：鼠 · <strong>星座</strong>：双鱼座 · <strong>农历</strong>：一九七二年正月二十</p>
+<h2 id="12">1.2 夜子时的命理意义（关键）</h2>
+<p>你出生在 <strong>23:45</strong>，属于 <strong>夜子时（晚子时，23:00–24:00）</strong>。这是一个需要特别说明的时辰：</p>
+<table>
+<thead>
+<tr>
+<th>规则</th>
+<th>内容</th>
+<th>应用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>日期归属</strong></td>
+<td>夜子时仍属当日，日柱不变</td>
+<td>日柱 = 乙未（3/5 的日柱）</td>
+</tr>
+<tr>
+<td><strong>时柱起法</strong></td>
+<td>时干按<strong>次日</strong>日干起（五鼠遁）</td>
+<td>次日为丙申日 → 丙辛从戊起 → <strong>戊子时</strong></td>
+</tr>
+<tr>
+<td><strong>月柱交接</strong></td>
+<td>惊蛰 1972-03-05 19:28 交接</td>
+<td>23:45 已过 → 月柱由壬寅换 <strong>癸卯</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>另有「夜子时日柱也换次日」的流派（则成 壬子 癸卯 丙申 戊子）。本文采用主流的「日柱不变、时柱换日」口径。若你师从另一派，可据丙申日重解——但四柱其他部分与结论主体不受影响。</p>
+</blockquote>
+<h2 id="13">1.3 五行量化分布</h2>
+<table>
+<thead>
+<tr>
+<th>五行</th>
+<th style="text-align: right;">数量</th>
+<th style="text-align: right;">占比</th>
+<th>状态</th>
+<th>十神归属</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>水</strong></td>
+<td style="text-align: right;">4（壬、癸、子、子）</td>
+<td style="text-align: right;">44%</td>
+<td>极旺</td>
+<td>印（正印1、偏印3）</td>
+</tr>
+<tr>
+<td><strong>木</strong></td>
+<td style="text-align: right;">3（乙、卯、乙）</td>
+<td style="text-align: right;">33%</td>
+<td>旺</td>
+<td>日主+比肩</td>
+</tr>
+<tr>
+<td><strong>土</strong></td>
+<td style="text-align: right;">2（戊、未）</td>
+<td style="text-align: right;">22%</td>
+<td>中</td>
+<td>财（正财1、偏财1）</td>
+</tr>
+<tr>
+<td><strong>火</strong></td>
+<td style="text-align: right;">1（未中丁）</td>
+<td style="text-align: right;">11%</td>
+<td>弱</td>
+<td>食神</td>
+</tr>
+<tr>
+<td><strong>金</strong></td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0%</td>
+<td><strong>缺</strong></td>
+<td>官杀（正官、七杀全无）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>结构定性</strong>：印比成势（水木合计 77%）、财星孤立（土 22%）、食神藏支微弱（火 11%）、官杀真空（金 0%）。这是一个典型的 <strong>「身旺印旺、财官薄弱」</strong> 结构。</p>
+<hr />
+<h1 id="_4">第二部分 旺衰与格局</h1>
+<h2 id="21">2.1 日主旺衰四维度细论</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>判定</th>
+<th>详细依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>得令</strong></td>
+<td>✅ 极强</td>
+<td>乙木生于卯月，卯为乙之禄地，仲春木气最旺。《穷通宝鉴》以二月乙木「木旺之时」，当令无疑</td>
+</tr>
+<tr>
+<td><strong>得地</strong></td>
+<td>✅ 强</td>
+<td>月支卯为禄（本气乙），日支未中藏乙（余气），日主有两条根；年时双子虽不直接为木根，但水生木，间接固本</td>
+</tr>
+<tr>
+<td><strong>得生</strong></td>
+<td>✅ 极强</td>
+<td>天干壬（正印）、癸（偏印）双透生身；地支子水两重，印星源深流长；卯未半合木局助身</td>
+</tr>
+<tr>
+<td><strong>得势</strong></td>
+<td>✅ 强</td>
+<td>天干四字：壬、癸生身，乙为自身，仅戊土耗身；无官杀克身、无强食伤泄身（丁火仅藏支）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>综合结论：身旺，且偏旺（接近太旺边缘）</strong>。印比两旺，日主力量充沛有余。</p>
+<blockquote>
+<p>注意：虽印比旺，但未达「从旺格」——因时干戊土财星透出有根（未土），且日支未中藏丁火食神，命局有耗泄之物，故不作专旺，仍以扶抑法论。</p>
+</blockquote>
+<h2 id="22">2.2 格局判定</h2>
+<h3 id="_5">主格：建禄格</h3>
+<p>月令卯木为乙木之禄，不以印绶论，取 <strong>建禄格</strong>（又称「禄旺格」）。</p>
+<ul>
+<li>建禄格之人，多主 <strong>自立自强、白手起家、不依祖业</strong>——因禄在月令，日主已能自养，不靠印庇。</li>
+<li>建禄格喜 <strong>财官透干有气</strong>，构成「禄马同乡」或「财官相生」为佳；忌印比再旺夺食、劫财。</li>
+<li>此命财星戊土透时干，但被壬癸水印围绕（水印多，木旺克土），财星受损——<strong>建禄而财轻，是一大关键</strong>。</li>
+</ul>
+<h3 id="_6">兼格：印格（偏印为主）</h3>
+<p>壬癸双透、子水两重，印星力量甚至超过禄气本身，形成 <strong>建禄兼印</strong> 的复合结构。</p>
+<ul>
+<li>印旺主学识、悟性、记忆力，也主依赖、惰性与思想包袱。</li>
+<li>偏印（癸）透月干，兼有「偏印格」的偏才、孤僻、玄学缘特质。</li>
+</ul>
+<h3 id="_7">格局层次评定</h3>
+<table>
+<thead>
+<tr>
+<th>判据</th>
+<th>此命表现</th>
+<th>评价</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>禄旺有财</td>
+<td>戊土财透时干，有未土根</td>
+<td>中上——有财可求，但财轻</td>
+</tr>
+<tr>
+<td>财官相生</td>
+<td>官杀全无，财无官护</td>
+<td>偏弱——缺「官」这一环</td>
+</tr>
+<tr>
+<td>食神生财</td>
+<td>丁火食神藏未中，不透</td>
+<td>中——需运引透</td>
+</tr>
+<tr>
+<td>印旺夺食</td>
+<td>水印旺，丁火受克</td>
+<td>减分——才华易被压制</td>
+</tr>
+<tr>
+<td>调候得宜</td>
+<td>缺丙火，仅丁火藏支</td>
+<td>减分——寒木需阳暖</td>
+</tr>
+</tbody>
+</table>
+<p><strong>格局层次：中上格局，但有明显「病点」</strong>——印旺水泛、官杀缺失、调候不足。得运（火土金）扶助则大成，逢忌运（水木）则困顿。属于 <strong>「成败在运」</strong> 的命局结构。</p>
+<hr />
+<h1 id="_8">第三部分 用神与调候</h1>
+<h2 id="31">3.1 用神选取（三维度）</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>方法</th>
+<th>取用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>扶抑法</strong></td>
+<td>身旺印旺，宜克泄耗</td>
+<td><strong>土（财）耗身制水</strong>、<strong>火（食伤）泄秀</strong>、<strong>金（官杀）克身</strong></td>
+</tr>
+<tr>
+<td><strong>调候法</strong></td>
+<td>仲春乙木，寒木向阳</td>
+<td><strong>丙火</strong>为第一调候（太阳之火暖局），丁火次之</td>
+</tr>
+<tr>
+<td><strong>通关法</strong></td>
+<td>水木成势克土，通关者在火</td>
+<td><strong>火</strong>通水木与土之关（水生木→木生火→火生土→土制水，形成流转）</td>
+</tr>
+</tbody>
+</table>
+<h2 id="32">3.2 用神优先级</h2>
+<table>
+<thead>
+<tr>
+<th>优先级</th>
+<th>五行</th>
+<th>十神</th>
+<th>作用</th>
+<th>命中状况</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>第一用神</strong></td>
+<td><strong>土</strong></td>
+<td>财</td>
+<td>耗身、制水（土克水）、承载万物</td>
+<td>戊土透时干、未土有根，但被水木包围，力单</td>
+</tr>
+<tr>
+<td><strong>第二用神</strong></td>
+<td><strong>火</strong></td>
+<td>食伤</td>
+<td>泄秀生财、调候暖局、通关</td>
+<td>仅未中一点丁火，微弱且受水印压制</td>
+</tr>
+<tr>
+<td><strong>第三用神（运中求）</strong></td>
+<td><strong>金</strong></td>
+<td>官杀</td>
+<td>制身立规矩、护财（金克木，免木克土）</td>
+<td>命中全无，行运遇金方显</td>
+</tr>
+<tr>
+<td><strong>忌神</strong></td>
+<td><strong>水</strong></td>
+<td>印</td>
+<td>再增则水多木浮、淹没丁火</td>
+<td>已极旺，逢之大忌</td>
+</tr>
+<tr>
+<td><strong>忌神</strong></td>
+<td><strong>木</strong></td>
+<td>比劫</td>
+<td>再增则夺食、劫财</td>
+<td>已旺，逢之不利</td>
+</tr>
+</tbody>
+</table>
+<h2 id="33">3.3 调候专论（《穷通宝鉴》视角）</h2>
+<p>《穷通宝鉴》论二月乙木：<strong>「木气正当条达，先丙后癸，木火通明为上格」</strong>。</p>
+<table>
+<thead>
+<tr>
+<th>调候要素</th>
+<th>命中情况</th>
+<th>影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>丙火</strong>（太阳）</td>
+<td>全无</td>
+<td>缺暖局之光，格局光度不足，才华不易显扬</td>
+</tr>
+<tr>
+<td><strong>癸水</strong>（雨露）</td>
+<td>癸透月干、子水两重</td>
+<td>滋润太过，反成水患（水多木浮）</td>
+</tr>
+<tr>
+<td><strong>戊土</strong>（财）</td>
+<td>戊透时干</td>
+<td>有土制水，是命中的自救之物</td>
+</tr>
+</tbody>
+</table>
+<p><strong>核心调候结论</strong>：命中 <strong>水盛而火微，寒湿有余、温暖不足</strong>。一生最需补火（尤丙火）——体现为：主动接近阳光、温暖环境、向南发展、从事火的行业（见第九部分），以及在心态上保持积极外放（火主礼、主明朗）。火运到来时（丙午、丁未），往往是最顺遂的阶段。</p>
+<h2 id="34">3.4 病药关系图解</h2>
+<pre><code>病点①：印旺水泛 ──── 药：土（财）制水 ──── 戊土已透，力不足，需运补
+病点②：才华受抑 ──── 药：火（食伤）泄秀 ── 丁火藏支，需运引透
+病点③：无官无束 ──── 药：金（官杀）立规 ── 命中全无，行运遇金方显
+病点④：寒木缺阳 ──── 药：丙火调候 ──────── 全无，是终身课题
+</code></pre>
+<p>四病四药，皆落在 <strong>土、火、金</strong>——这正是喜用神，也是行运吉凶的分水岭。</p>
+<hr />
+<h1 id="_9">第四部分 干支关系网</h1>
+<h2 id="41">4.1 天干关系</h2>
+<table>
+<thead>
+<tr>
+<th>关系</th>
+<th>组合</th>
+<th>分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>天干相合</strong></td>
+<td>无</td>
+<td>壬癸乙戊之间无合（乙庚合、戊癸合、壬丁合皆不成对）</td>
+</tr>
+<tr>
+<td><strong>天干相克</strong></td>
+<td>乙克戊</td>
+<td>日主乙木克时干戊土（木克土）——日主直接克财，<strong>求财心强、主动掌控财务</strong></td>
+</tr>
+<tr>
+<td><strong>天干相生</strong></td>
+<td>壬→乙、癸→乙</td>
+<td>双印生身，源源不断</td>
+</tr>
+<tr>
+<td><strong>天干并透</strong></td>
+<td>壬癸并透</td>
+<td>正偏印混杂，思维多元但易纠结</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>说明：夜子时若按「日柱换次日」派（丙申日），则天干成 壬癸丙戊，丙戊成食神生财、壬丙有水火既济之象——那一派会读出更强的才华与财气。两派可并参。</p>
+</blockquote>
+<h2 id="42">4.2 地支关系</h2>
+<table>
+<thead>
+<tr>
+<th>关系</th>
+<th>组合</th>
+<th>分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>子卯相刑</strong></td>
+<td>年支子 × 月支卯、时支子 × 月支卯</td>
+<td>两组「无礼之刑」。印（子）刑比（卯）——<strong>思想与自我冲突</strong>，与长辈/上司关系易有隐性摩擦，规则感与自由感的拉扯</td>
+</tr>
+<tr>
+<td><strong>子未相害</strong></td>
+<td>年支子 × 日支未、时支子 × 日支未</td>
+<td>两组六害。印害财库——<strong>财务易有暗耗</strong>，母亲与配偶之间易有观念分歧，内心常有隐忧</td>
+</tr>
+<tr>
+<td><strong>卯未半合木局</strong></td>
+<td>月支卯 × 日支未</td>
+<td>亥卯未三合木局之半合，<strong>增强木势</strong>，朋友助力但同时加固印比之旺</td>
+</tr>
+<tr>
+<td><strong>子子比和</strong></td>
+<td>年支子 × 时支子</td>
+<td>双水并立，印星叠加，思维活跃、信息敏感，但情绪易波动</td>
+</tr>
+<tr>
+<td><strong>地支相冲</strong></td>
+<td>无</td>
+<td>命局无冲，结构相对稳定，人生少剧烈动荡（但大运流年逢冲会引动）</td>
+</tr>
+</tbody>
+</table>
+<h2 id="43">4.3 刑冲合害的综合效应</h2>
+<p>命局呈现 <strong>「内耗型」结构</strong>：外表身旺强势（水木成势），内部却有子卯刑、子未害两重暗耗——</p>
+<ul>
+<li><strong>对外的象</strong>：独立、有主见、能扛事、资源感强（印旺）。</li>
+<li><strong>对内的象</strong>：自我质疑、思想拉扯、亲密关系中易有暗伤（刑害在日支与月支）。</li>
+<li>** Turning point**：行火土运时，用神到位，内耗转化为创造力；行水木运时，内耗放大为焦虑与停滞。</li>
+</ul>
+<hr />
+<h1 id="_10">第五部分 神煞系统</h1>
+<blockquote>
+<p>神煞为传统命理的辅助参考，权重低于五行格局，此处列其主要者供参考。</p>
+</blockquote>
+<h2 id="51">5.1 主要神煞</h2>
+<table>
+<thead>
+<tr>
+<th>神煞</th>
+<th>查法</th>
+<th>命中情况</th>
+<th>传统含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>天乙贵人</strong></td>
+<td>甲戊庚牛羊，乙己鼠猴乡…乙日见子、申</td>
+<td>✅ <strong>年支子、时支子，双重天乙贵人</strong></td>
+<td>逢凶化吉、易得贵人相助，人缘中有助力</td>
+</tr>
+<tr>
+<td><strong>文昌贵人</strong></td>
+<td>甲乙巳午…乙日见午</td>
+<td>❌ 命中无午（午在大运31-40出现）</td>
+<td>主聪明好学、文才；大运补午时文昌到位</td>
+</tr>
+<tr>
+<td><strong>福星贵人</strong></td>
+<td>乙癸逢牛…乙日见丑</td>
+<td>❌ 命中无丑</td>
+<td>主一生福气、衣食无忧</td>
+</tr>
+<tr>
+<td><strong>天厨贵人</strong></td>
+<td>乙日见于（另说）</td>
+<td>⚠️ 子水为印非天厨</td>
+<td>主口福、饮食</td>
+</tr>
+<tr>
+<td><strong>桃花（咸池）</strong></td>
+<td>申子辰见酉、寅午戌见卯、巳酉丑见午、亥卯未见子</td>
+<td>✅ <strong>日支未（亥卯未局）见子，双桃花</strong></td>
+<td>异性缘佳、有魅力、艺术气质</td>
+</tr>
+<tr>
+<td><strong>华盖</strong></td>
+<td>亥卯未见未</td>
+<td>✅ <strong>日支未即华盖</strong></td>
+<td>孤高、聪慧、喜哲学玄学艺术，六亲缘薄</td>
+</tr>
+<tr>
+<td><strong>将星</strong></td>
+<td>申子辰见子</td>
+<td>✅ <strong>双子为将星</strong></td>
+<td>有领导欲与组织力</td>
+</tr>
+<tr>
+<td><strong>驿马</strong></td>
+<td>亥卯未见巳</td>
+<td>❌ 命中无巳（巳为旬空）</td>
+<td>主奔波变动；行运逢巳引动</td>
+</tr>
+<tr>
+<td><strong>禄神</strong></td>
+<td>乙禄在卯</td>
+<td>✅ <strong>月支卯即禄</strong></td>
+<td>衣食不缺、自立</td>
+</tr>
+<tr>
+<td><strong>羊刃</strong></td>
+<td>乙刃在寅（阳刃阴刃说法不一）</td>
+<td>❌ 命中无寅</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>空亡</strong></td>
+<td>乙未日旬空辰巳</td>
+<td>✅ 辰巳为空</td>
+<td>辰巳相关宫位/事项易落空；行运填实时引动</td>
+</tr>
+<tr>
+<td><strong>孤辰寡宿</strong></td>
+<td>亥子丑年：孤辰寅、寡宿戌</td>
+<td>❌ 命中无寅戌</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>天德/月德</strong></td>
+<td>二月天德在申、月德在甲</td>
+<td>❌ 命中无申甲</td>
+<td>主仁善、逢凶化吉之力较弱</td>
+</tr>
+</tbody>
+</table>
+<h2 id="52">5.2 神煞综合解读</h2>
+<p><strong>吉星组合</strong>：<strong>双天乙贵人 + 华盖 + 将星 + 双桃花 + 禄神</strong>——这是一个很有辨识度的组合：</p>
+<ul>
+<li><strong>贵人+将星</strong>：人缘中有助力，具领导潜质，能聚人。</li>
+<li><strong>华盖+桃花</strong>：既有孤高内省的一面（华盖），又有魅力与人缘（桃花）——<strong>外热内冷、交往广而知音少</strong>。</li>
+<li><strong>禄神</strong>：自立，不靠祖荫。</li>
+</ul>
+<p><strong>凶煞提示</strong>：子卯刑、子未害（见第四部分）比神煞层面的凶星更值得关注；辰巳旬空提示相关领域（辰=水库/田宅、巳=驿马/财）易有「有实无名」或「得而复失」之象。</p>
+<hr />
+<h1 id="_11">第六部分 十神全解</h1>
+<h2 id="61">6.1 印星（水）— 命局最旺之力</h2>
+<table>
+<thead>
+<tr>
+<th>十神</th>
+<th>位置</th>
+<th>强弱</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>正印（壬）</strong></td>
+<td>年干</td>
+<td>强</td>
+<td>主长辈庇荫、学历、名誉、慈悲心。年柱见正印，早年家庭教育重视，与长辈缘深</td>
+</tr>
+<tr>
+<td><strong>偏印（癸）</strong></td>
+<td>月干</td>
+<td>强</td>
+<td>主偏才、悟性、宗教玄学缘、独创思维。月干偏印，思维不走寻常路，喜欢钻研冷门领域；也主孤独感与精神洁癖</td>
+</tr>
+<tr>
+<td><strong>偏印（子中癸）</strong></td>
+<td>年支、时支</td>
+<td>极强</td>
+<td>印星根深，学习与吸收能力极强，但也易想太多、行动滞后</td>
+</tr>
+</tbody>
+</table>
+<p><strong>印旺的双重性</strong>：
+- <strong>正面</strong>：聪明、记忆力强、学识渊博、有钻研精神、能得长辈/贵人助。
+- <strong>负面</strong>：依赖性强、行动力不足、思想包袱重、易钻牛角尖、不喜实务操作。</p>
+<h2 id="62">6.2 比劫（木）— 自我与主见</h2>
+<table>
+<thead>
+<tr>
+<th>十神</th>
+<th>位置</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>比肩（卯）</strong></td>
+<td>月支（禄）</td>
+<td>独立、自尊强、有主见；月令比肩，自我意识突出，不愿随波逐流</td>
+</tr>
+<tr>
+<td><strong>比肩（未中乙）</strong></td>
+<td>日支余气</td>
+<td>配偶宫藏比肩，伴侣个性也强，或婚姻中自我与伴侣的拉扯</td>
+</tr>
+</tbody>
+</table>
+<p><strong>比劫旺的双重性</strong>：
+- <strong>正面</strong>：自信、独立、抗压、竞争中不退缩。
+- <strong>负面</strong>：固执、不易妥协、合作中易争主导权、<strong>劫财（夺财）倾向</strong>——财星被比劫包围，钱财易散。</p>
+<h2 id="63">6.3 财星（土）— 命局的关键用神</h2>
+<table>
+<thead>
+<tr>
+<th>十神</th>
+<th>位置</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>正财（戊）</strong></td>
+<td>时干</td>
+<td>正财透出，主务实、重结果、晚运财旺；时柱主晚年与事业成果，晚年财务意识强</td>
+</tr>
+<tr>
+<td><strong>偏财（未中己）</strong></td>
+<td>日支本气</td>
+<td>日坐偏财，异性缘佳、慷慨、有理财波动；也主「妻宫为财」——男命以财为妻，妻缘存在</td>
+</tr>
+</tbody>
+</table>
+<p><strong>财星的核心矛盾</strong>：财是此命第一用神，但 <strong>财轻被克</strong>——</p>
+<ul>
+<li>水旺（印）虽不直接克土，但木旺（比劫）克土（财），财星受比劫环绕。</li>
+<li>戊土坐时干，下有未土根，尚能自立，但全局木旺，财星长期受压。</li>
+<li><strong>命理结论</strong>：财可求，但需靠 <strong>持续的专业输出</strong>（火泄秀生财）与 <strong>制度化的收入结构</strong>（金官护财），不宜投机、不宜为人作保、不宜合伙财务不清。</li>
+</ul>
+<h2 id="64">6.4 食伤（火）— 才华的出口</h2>
+<table>
+<thead>
+<tr>
+<th>十神</th>
+<th>位置</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>食神（未中丁）</strong></td>
+<td>日支中气</td>
+<td>才华、口福、审美、子女缘。藏而不透——才华内敛，需要运或环境引动才显</td>
+</tr>
+</tbody>
+</table>
+<p><strong>食神的困境与突破</strong>：
+- 丁火在未中，被月令卯木生（木生火）本可有力，但天干壬癸水印重，水克火，丁火受制。
+- 印旺克食 → 「才华被压制、想法多而表达少、做事拘谨」。
+- <strong>突破之道</strong>：行火运（丙午、丁未）时食神透出，才华得以发挥——这也是为什么 31–50 岁是事业黄金期。</p>
+<h2 id="65">6.5 官杀（金）— 命局最缺之物</h2>
+<table>
+<thead>
+<tr>
+<th>十神</th>
+<th>位置</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>正官/七杀</strong></td>
+<td><strong>全无</strong></td>
+<td>官杀主事业平台、权威、规则、法律意识、约束、男命子女</td>
+</tr>
+</tbody>
+</table>
+<p><strong>官杀全无的深层影响</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>层面</th>
+<th>表现</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>性格</strong></td>
+<td>不喜被管束、讨厌层级压制、自主意识极强</td>
+</tr>
+<tr>
+<td><strong>事业</strong></td>
+<td>不适合强等级体制；适合自由职业、专业技术、开创型岗位</td>
+</tr>
+<tr>
+<td><strong>行为</strong></td>
+<td>规则意识相对淡薄，易凭个人好恶行事</td>
+</tr>
+<tr>
+<td><strong>子女缘</strong></td>
+<td>男命官杀为子女星，全无则子女缘或个人对子女的主导感较弱（需结合大运）</td>
+</tr>
+<tr>
+<td><strong>转机</strong></td>
+<td>行金运（戊申、己酉、庚戌）时官杀到位，事业反而有规范化的跃升</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="_12">第七部分 六亲专题</h1>
+<blockquote>
+<p>六亲以十神为表征，兼看宫位（年=祖上/父母宫，月=父母/兄弟宫，日=配偶宫，时=子女宫），仅供参考。</p>
+</blockquote>
+<h2 id="71">7.1 父母（印星为用，亦为忌）</h2>
+<ul>
+<li>印星极旺 → <strong>父母（尤其母亲）影响力大</strong>，早年家教严格或期望高，长辈缘深且得到实际庇护。</li>
+<li>但印旺为忌 → 父母的期望也可能成为心理负担，易有「被安排」与「自我意志」的拉扯（对应子卯刑）。</li>
+<li>偏印透月干 → 与父辈关系或有距离感，或父亲较为忙碌/严厉/想法独特。</li>
+</ul>
+<h2 id="72">7.2 兄弟姐妹（比劫）</h2>
+<ul>
+<li>比肩旺于月支 → 同辈朋友多、竞争意识强；兄弟姐妹中易有个性强、各自独立者。</li>
+<li>比劫为忌 → 财务上不宜与兄弟朋友深度捆绑（合伙、借贷需谨慎）。</li>
+</ul>
+<h2 id="73">7.3 婚姻配偶（财为妻，日支为配偶宫）</h2>
+<ul>
+<li>日支未为财库（藏己土偏财）→ <strong>妻缘存在，配偶务实、有理财观念</strong>。</li>
+<li>未中藏乙木比肩 → 配偶也有主见，婚姻中「两个强意志」的互动。</li>
+<li>子未相害（两重）→ <strong>配偶宫受灾星</strong> → 婚姻中易有暗耗、误解、或双方家庭（尤其母亲与配偶）的观念摩擦。</li>
+<li>官杀全无 → 男命以财为妻、官杀为子女，婚姻的责任约束感相对弱，更强调情感与实际的平衡。</li>
+<li><strong>综合</strong>：宜晚婚、宜找个性温和包容型配偶、宜充分沟通；早婚或仓促结合易生波折。</li>
+</ul>
+<h2 id="74">7.4 子女（食伤/官杀）</h2>
+<ul>
+<li>食神（丁火）藏而未透 → 子女缘有但不够显，或子女才华内敛。</li>
+<li>官杀（金）全无 → 男命子女星弱，与子女的互动可能偏淡，或子女独立较早。</li>
+<li>时柱戊子（财+印）→ 晚年重物质与精神双重安稳，对子女期望偏向「安稳务实」。</li>
+<li>行金运（51岁后）官杀到位 → 与子女关系或有新的互动契机。</li>
+</ul>
+<h2 id="75">7.5 朋友社交</h2>
+<ul>
+<li>比肩旺 + 天乙贵人双现 → 朋友圈广、能得朋友助力。</li>
+<li>华盖+孤辰组合（华盖确有、孤辰无）→ 交往虽广，深知己少，独处时多。</li>
+<li>子卯刑 → 易与朋友/同事发生理念摩擦，宜「亲疏有度」。</li>
+</ul>
+<hr />
+<h1 id="_13">第八部分 性格心理画像</h1>
+<h2 id="81">8.1 优势特质</h2>
+<table>
+<thead>
+<tr>
+<th>特质</th>
+<th>命理依据</th>
+<th>现实表现</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>聪慧好学</strong></td>
+<td>印星极旺、双天乙贵人</td>
+<td>吸收能力强、记忆力好、喜钻研</td>
+</tr>
+<tr>
+<td><strong>独立自主</strong></td>
+<td>建禄格、比肩旺</td>
+<td>不依赖他人、主见强、抗压</td>
+</tr>
+<tr>
+<td><strong>思维独特</strong></td>
+<td>偏印透干、华盖</td>
+<td>逆向思维、喜哲学玄学、创意</td>
+</tr>
+<tr>
+<td><strong>有领导力</strong></td>
+<td>将星、禄神</td>
+<td>能组织协调、关键时刻能扛事</td>
+</tr>
+<tr>
+<td><strong>务实趋向</strong></td>
+<td>正财透时干</td>
+<td>晚年重实际、重成果</td>
+</tr>
+<tr>
+<td><strong>人缘助力</strong></td>
+<td>双天乙贵人、桃花</td>
+<td>有魅力、易得贵人</td>
+</tr>
+</tbody>
+</table>
+<h2 id="82">8.2 需注意的倾向</h2>
+<table>
+<thead>
+<tr>
+<th>倾向</th>
+<th>命理依据</th>
+<th>建议方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>想太多、行动慢</strong></td>
+<td>印旺克食、水多木浮</td>
+<td>设定截止日期、强制落地、以结果为导向</td>
+</tr>
+<tr>
+<td><strong>固执己见</strong></td>
+<td>比肩旺、无官杀约束</td>
+<td>主动听取反对意见、建立外部反馈机制</td>
+</tr>
+<tr>
+<td><strong>情绪暗耗</strong></td>
+<td>子卯刑、子未害</td>
+<td>规律的身心调节（运动、冥想）、避免内耗</td>
+</tr>
+<tr>
+<td><strong>财不易守</strong></td>
+<td>财轻被劫、印旺</td>
+<td>稳健理财、避免投机与担保、制度化收入</td>
+</tr>
+<tr>
+<td><strong>孤高疏离</strong></td>
+<td>华盖、偏印</td>
+<td>主动维护深度关系、避免自我封闭</td>
+</tr>
+<tr>
+<td><strong>不喜约束</strong></td>
+<td>官杀全无</td>
+<td>选择契合天性的职业形态（见下）</td>
+</tr>
+</tbody>
+</table>
+<h2 id="83">8.3 人格关键词</h2>
+<blockquote>
+<p><strong>「外柔内刚的思索者」</strong> —— 表面温和灵活（乙木、水旺），内在坚定有主见（禄旺、比劫）；思维深邃（偏印、华盖），行动需外力催化（印克食）；一生课题是 <strong>把丰富的内在转化为扎实的外部成果</strong>。</p>
+</blockquote>
+<hr />
+<h1 id="_14">第九部分 事业·财富·婚姻·健康专题</h1>
+<h2 id="91">9.1 事业</h2>
+<h3 id="_15">命理指向</h3>
+<table>
+<thead>
+<tr>
+<th>依据</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>建禄格 + 官杀全无</td>
+<td>自立型、不喜层级体制、适合专业技术/自由职业/开创</td>
+</tr>
+<tr>
+<td>食神藏支（火）</td>
+<td>才华型，需运营或平台将才华变现</td>
+</tr>
+<tr>
+<td>财透时干</td>
+<td>晚运事业成果显著，越老越务实</td>
+</tr>
+<tr>
+<td>印旺</td>
+<td>适合知识密集型、研究型、教育型领域</td>
+</tr>
+<tr>
+<td>华盖 + 偏印</td>
+<td>玄学、哲学、艺术、宗教缘深</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_16">适合方向（五行分类）</h3>
+<table>
+<thead>
+<tr>
+<th>五行</th>
+<th>行业方向</th>
+<th>契合度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>火（喜用）</strong></td>
+<td>文化传媒、教育、出版、影视、餐饮、能源、电子科技、心理咨询、培训讲师</td>
+<td>⭐⭐⭐⭐⭐</td>
+</tr>
+<tr>
+<td><strong>土（喜用）</strong></td>
+<td>房地产、建筑、农业、矿产、仓储、管理咨询、财务金融（土性）</td>
+<td>⭐⭐⭐⭐⭐</td>
+</tr>
+<tr>
+<td><strong>金（运中喜）</strong></td>
+<td>机械制造、五金、汽车、金融、法律、精密技术、军警纪律型岗位</td>
+<td>⭐⭐⭐⭐</td>
+</tr>
+<tr>
+<td><strong>水（忌）</strong></td>
+<td>物流、贸易、水产、旅游、流体行业——并非不可，但易辛苦或在其中感到消耗</td>
+<td>⭐⭐</td>
+</tr>
+<tr>
+<td><strong>木（忌）</strong></td>
+<td>农林、木材、家具、纺织——同质化加剧，宜谨慎</td>
+<td>⭐⭐</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_17">事业策略</h3>
+<ol>
+<li><strong>走「专业+表达」路线</strong>：印旺（专业深度）+ 火运（表达输出）——技术专家型博主/讲师/顾问是最优解。</li>
+<li><strong>避开强层级体制</strong>：官杀全无，在层级森严的环境中易压抑、难持久。</li>
+<li><strong>中年火土运是黄金期</strong>：31–70 岁务必聚焦主业、建立个人品牌与资产。</li>
+<li><strong>合伙需慎重</strong>：比劫旺，财务权要清晰。</li>
+</ol>
+<h2 id="92">9.2 财富</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>财星状态</strong></td>
+<td>正财戊透时干、偏财己藏日支——财有，但被印比包围，属「财轻」</td>
+</tr>
+<tr>
+<td><strong>求财模式</strong></td>
+<td>靠专业技能稳定产出（食神生财路径），非投机暴富型</td>
+</tr>
+<tr>
+<td><strong>财的隐患</strong></td>
+<td>①比劫夺财（合伙/借贷风险）②印旺消耗（过度学习投入、精神消费）③子未害（暗耗）</td>
+</tr>
+<tr>
+<td><strong>最佳策略</strong></td>
+<td>建立「制度化、可持续」的收入结构（薪金+专业服务+资产性收入），忌高风险投机</td>
+</tr>
+<tr>
+<td><strong>财运节点</strong></td>
+<td>戊申（51–60）、己酉（61–70）土金运，财星得力，是财富积累高峰</td>
+</tr>
+</tbody>
+</table>
+<h2 id="93">9.3 婚姻感情</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>妻星</strong></td>
+<td>正财戊（时干）、偏财己（日支）——妻缘存在， spouse 务实</td>
+</tr>
+<tr>
+<td><strong>配偶宫</strong></td>
+<td>日支未，藏己土偏财、丁火食神、乙木比肩——配偶务实、有才华、也有主见</td>
+</tr>
+<tr>
+<td><strong>隐患</strong></td>
+<td>子未害×2（配偶宫受灾）、比肩在配偶宫（竞争/自我拉扯）、官杀全无（责任约束感弱）</td>
+</tr>
+<tr>
+<td><strong>趋势</strong></td>
+<td>早婚易波折，晚婚更稳；婚姻质量取决于沟通与边界感</td>
+</tr>
+<tr>
+<td><strong>改善方向</strong></td>
+<td>①晚婚、择温和包容型伴侣 ②避免双方家庭过度介入 ③建立共同财务规则（财为用神）④行火土运时感情趋稳</td>
+</tr>
+</tbody>
+</table>
+<h2 id="94">9.4 健康（传统命理视角，非医学建议）</h2>
+<table>
+<thead>
+<tr>
+<th>依据</th>
+<th>关注点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>水旺（44%）</td>
+<td>寒湿体质倾向；肾与泌尿系统、代谢、循环（传统对应）</td>
+</tr>
+<tr>
+<td>木旺（33%）</td>
+<td>肝、胆、神经系统（传统对应）；情绪压力易肝郁</td>
+</tr>
+<tr>
+<td>土中（22%）被木克</td>
+<td>脾胃、消化系统（木克土）</td>
+</tr>
+<tr>
+<td>火弱（11%）</td>
+<td>心血管动力、阳气不足（传统说法）</td>
+</tr>
+<tr>
+<td>金缺（0%）</td>
+<td>呼吸系统、皮肤（传统说法）</td>
+</tr>
+<tr>
+<td>子未害、子卯刑</td>
+<td>隐性慢性消耗、情绪相关</td>
+</tr>
+</tbody>
+</table>
+<p><strong>养生方向</strong>（传统说法）：温阳散寒（火）、健脾（土）、疏肝（木之疏通）、规律作息；命理上「补火」既指行运，也指生活方式——多晒太阳、适度运动、向南/温暖环境、保持积极社交。</p>
+<blockquote>
+<p>⚠️ 以上为传统命理的健康象征系统，<strong>不构成医学诊断或建议</strong>，身体问题请就医。</p>
+</blockquote>
+<hr />
+<h1 id="_18">第十部分 大运流年</h1>
+<h2 id="101">10.1 大运排定</h2>
+<ul>
+<li><strong>起运</strong>：10岁0月10天（约 1982 年起运）</li>
+<li><strong>顺序</strong>：壬子年阳干、男命 → <strong>大运顺行</strong>，从月柱癸卯顺排</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>大运</th>
+<th>岁数</th>
+<th>干支</th>
+<th>五行</th>
+<th>喜忌</th>
+<th>人生阶段研判</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>童限</td>
+<td>1–10</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>童年，家庭庇护期</td>
+</tr>
+<tr>
+<td>第一运</td>
+<td>11–20</td>
+<td><strong>甲辰</strong></td>
+<td>木土</td>
+<td>忌（木增比劫）</td>
+<td>求学阶段，压力与积累并存；辰为水库，辰辰自刑需留意情绪</td>
+</tr>
+<tr>
+<td>第二运</td>
+<td>21–30</td>
+<td><strong>乙巳</strong></td>
+<td>木火</td>
+<td>半喜（巳火调候）</td>
+<td>巳中丙火暗藏，才华初显；巳为驿马（命中空亡填实），变动增多</td>
+</tr>
+<tr>
+<td>第三运</td>
+<td>31–40</td>
+<td><strong>丙午</strong></td>
+<td>火火</td>
+<td><strong>大喜</strong></td>
+<td><strong>丙火透出，调候到位、食神生财——事业起飞的第一黄金期</strong>；午为文昌，文才显达</td>
+</tr>
+<tr>
+<td>第四运</td>
+<td>41–50</td>
+<td><strong>丁未</strong></td>
+<td>火土</td>
+<td><strong>大喜</strong></td>
+<td>丁火食神+未土财库，泄秀生财；火土相生，成果落地，财运佳</td>
+</tr>
+<tr>
+<td>第五运</td>
+<td>51–60</td>
+<td><strong>戊申</strong></td>
+<td>土金</td>
+<td><strong>喜</strong></td>
+<td>戊土财星透、申金官杀到位——财官相生，事业规范化、地位提升</td>
+</tr>
+<tr>
+<td>第六运</td>
+<td>61–70</td>
+<td><strong>己酉</strong></td>
+<td>土金</td>
+<td><strong>喜</strong></td>
+<td>己土财、酉金官，印制得当；晚年安稳、有声望</td>
+</tr>
+<tr>
+<td>第七运</td>
+<td>71–80</td>
+<td><strong>庚戌</strong></td>
+<td>金土</td>
+<td>喜（金官杀）</td>
+<td>庚金正官透，戌土火库；自律、受人敬重</td>
+</tr>
+<tr>
+<td>第八运</td>
+<td>81–90</td>
+<td><strong>辛亥</strong></td>
+<td>金水</td>
+<td>忌（水增印）</td>
+<td>亥水增印、辛金虽官但生水；宜养生、顺其自然</td>
+</tr>
+<tr>
+<td>第九运</td>
+<td>91–100</td>
+<td><strong>壬子</strong></td>
+<td>水水</td>
+<td>忌</td>
+<td>印星再旺，回归内省</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_19">关键运总结</h3>
+<blockquote>
+<p><strong>31–70 岁（丙午→丁未→戊申→己酉）共 40 年，是命局用神全部到位的黄金期</strong>——火泄秀、土制水、金立规矩，结构从「印比壅塞」转为「食伤生财、财官相生」。这四步运是人生建功立业的主舞台。</p>
+</blockquote>
+<h2 id="102-20262031">10.2 流年详表（2026–2031）</h2>
+<blockquote>
+<p>结合八字大运（当前 51–60 戊申运）与紫微流年（当前丁未大限、流年逐岁），双术对照。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>八字流年</th>
+<th>紫微流年</th>
+<th>综合研判</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>2026</strong></td>
+<td>丙午（火火）· 喜用到位</td>
+<td>丙午 · 天同化禄、天机化权、文昌化科、<strong>廉贞化忌</strong></td>
+<td>八字火旺泄秀、事业有劲；紫微廉贞化忌主感情/人际需谨慎。吉中带忌，宜专注事业、慎处理关系</td>
+</tr>
+<tr>
+<td><strong>2027</strong></td>
+<td>丁未（火土）· 大喜</td>
+<td>丁未 · 太阴化禄、天同化权、天机化科、<strong>巨门化忌</strong></td>
+<td>火土相生、财库到位，<strong>财富与成果的高峰年</strong>；紫微巨门化忌主口舌是非，慎言、防小人</td>
+</tr>
+<tr>
+<td><strong>2028</strong></td>
+<td>戊申（土金）· 喜</td>
+<td>戊申 · 贪狼化禄、太阴化权、右弼化科、天机化忌</td>
+<td>财官相生，事业平台提升；紫微贪狼化禄主才艺财、交际得利，天机化忌防计划变动</td>
+</tr>
+<tr>
+<td><strong>2029</strong></td>
+<td>己酉（土金）· 喜</td>
+<td>己酉 · 武曲化禄、贪狼化权、天梁化科、文曲化忌</td>
+<td>武曲化禄主财星得力，<strong>财务收益显著</strong>；文曲化忌防文书契约疏漏</td>
+</tr>
+<tr>
+<td><strong>2030</strong></td>
+<td>庚戌（金土）· 喜</td>
+<td>庚戌 · 太阳化禄、武曲化权、太阴化科、天同化忌</td>
+<td>庚金正官透，地位提升、责任加重；天同化忌主安逸受损，宜主动进取</td>
+</tr>
+<tr>
+<td><strong>2031</strong></td>
+<td>辛亥（金水）· 忌</td>
+<td>辛亥 · 巨门化禄、太阳化权、文曲化科、文昌化忌</td>
+<td>辛亥水旺增印，八字转忌；紫微巨门化禄口才得利但文昌化忌防文书失误。宜守不宜攻</td>
+</tr>
+</tbody>
+</table>
+<p><strong>近五年策略</strong>：2026–2030 连续五年火土金喜用之年，是<strong>干事创业、积累财富、建立声望的窗口期</strong>；2031 辛亥转忌，宜提前布局防守。</p>
+<hr />
+<h1 id="_20">第十一部分 结构化总结</h1>
+<h2 id="111">11.1 命局一句话</h2>
+<blockquote>
+<p><strong>建禄身旺、印比成势，财官薄弱、火调候缺——以土财火食为用，金官杀为运中之助，成败在运。</strong></p>
+</blockquote>
+<h2 id="112">11.2 核心参数表</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>日主</td>
+<td>乙木（阴木）· 仲春禄地</td>
+</tr>
+<tr>
+<td>格局</td>
+<td>建禄格兼印格，中上格局有病点</td>
+</tr>
+<tr>
+<td>旺衰</td>
+<td>身旺（偏旺），印比两旺</td>
+</tr>
+<tr>
+<td>五行</td>
+<td>水44% 木33% 土22% 火11% 金0%</td>
+</tr>
+<tr>
+<td>喜用</td>
+<td>土（财）&gt; 火（食伤/调候）&gt; 金（官杀，运中求）</td>
+</tr>
+<tr>
+<td>忌神</td>
+<td>水（印）、木（比劫）</td>
+</tr>
+<tr>
+<td>病点</td>
+<td>印旺水泛、财轻被劫、官杀全无、丙火调候缺</td>
+</tr>
+<tr>
+<td>吉星</td>
+<td>双天乙贵人、将星、华盖、桃花、禄神</td>
+</tr>
+<tr>
+<td>暗耗</td>
+<td>子卯刑×2、子未害×2、辰巳旬空</td>
+</tr>
+<tr>
+<td>起运</td>
+<td>10岁，阳男顺行</td>
+</tr>
+<tr>
+<td>黄金运</td>
+<td>31–70岁（丙午、丁未、戊申、己酉）</td>
+</tr>
+<tr>
+<td>需谨慎</td>
+<td>11–20岁（甲辰）、81岁后（辛亥、壬子）</td>
+</tr>
+</tbody>
+</table>
+<h2 id="113">11.3 行动建议（命理视角）</h2>
+<table>
+<thead>
+<tr>
+<th>领域</th>
+<th>建议</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>事业</strong></td>
+<td>走专业技术+表达输出路线（火土行业），避开强层级体制，中年窗口期全力聚焦</td>
+</tr>
+<tr>
+<td><strong>财富</strong></td>
+<td>制度化收入、稳健理财，忌投机担保、忌合伙财务不清</td>
+</tr>
+<tr>
+<td><strong>感情</strong></td>
+<td>晚婚为宜、择温和包容伴侣、重视沟通与边界、避免双方家庭过度介入</td>
+</tr>
+<tr>
+<td><strong>养生</strong></td>
+<td>温阳健脾、疏肝解郁、规律作息（传统说法，非医学建议）</td>
+</tr>
+<tr>
+<td><strong>心态</strong></td>
+<td>以「输出」破「内耗」——把丰富的内在（印）转化为可见的成果（食伤生财），这是此命一生的主旋律</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><em>分析：WorkBuddy · 2026-12-01 · 数据源 lunar_python 万年历 · 仅供文化研究参考</em></p></div></div>
+    <div class="panel" id="panel-z"><div class="content"><h1 id="1972-03-05-2345">紫微斗数深度分析：1972-03-05 23:45（男）</h1>
+<blockquote>
+<p>农历一九七二年正月二十 · 生肖鼠 · 双鱼座
+排盘工具：iztro-py · 分析日期：2026-12-01
+<strong>声明</strong>：本文为传统术数文化的学术性结构分析，供文化研究参考，不构成确定性判断。</p>
+</blockquote>
+<hr />
+<h2 id="_1">目录</h2>
+<ul>
+<li><a href="#第一部分命盘总览">第一部分 命盘总览</a></li>
+<li><a href="#第二部分命宫与身宫深解">第二部分 命宫与身宫深解</a></li>
+<li><a href="#第三部分十二宫逐宫详解">第三部分 十二宫逐宫详解</a></li>
+<li><a href="#第四部分四化飞星分析">第四部分 四化飞星分析</a></li>
+<li><a href="#第五部分格局体系">第五部分 格局体系</a></li>
+<li><a href="#第六部分大限走势">第六部分 大限走势</a></li>
+<li><a href="#第七部分近年流年20262031">第七部分 近年流年（2026–2031）</a></li>
+<li><a href="#第八部分综合结论">第八部分 综合结论</a></li>
+</ul>
+<hr />
+<h1 id="_2">第一部分 命盘总览</h1>
+<h2 id="11">1.1 基本信息</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>阳历生日</strong></td>
+<td>1972-03-05 23:45（夜子时）</td>
+</tr>
+<tr>
+<td><strong>农历</strong></td>
+<td>一九七二年正月二十</td>
+</tr>
+<tr>
+<td><strong>生肖 / 星座</strong></td>
+<td>鼠 / 双鱼座</td>
+</tr>
+<tr>
+<td><strong>性别</strong></td>
+<td>男</td>
+</tr>
+<tr>
+<td><strong>五行局</strong></td>
+<td><strong>金四局</strong></td>
+</tr>
+<tr>
+<td><strong>命宫</strong></td>
+<td>壬寅 · 贪狼[平]（天马、火星[庙]同宫）</td>
+</tr>
+<tr>
+<td><strong>身宫</strong></td>
+<td>与命宫同在寅（命身同宫）</td>
+</tr>
+<tr>
+<td><strong>命主</strong></td>
+<td>禄存 · <strong>身主</strong> 火星</td>
+</tr>
+<tr>
+<td><strong>时辰口径</strong></td>
+<td>23点晚子时与次日0点早子时命宫同为贪狼（子时口径一致）</td>
+</tr>
+</tbody>
+</table>
+<h2 id="12">1.2 十二宫总表</h2>
+<table>
+<thead>
+<tr>
+<th>宫位</th>
+<th>干支</th>
+<th>主星（亮度/四化）</th>
+<th>辅星</th>
+<th>主要杂曜</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>命宫</strong></td>
+<td>壬寅</td>
+<td><strong>贪狼[平]</strong></td>
+<td>天马、火星[庙]</td>
+<td>八座、天才、天寿、封诰、旬空、截路、孤辰、阴煞</td>
+</tr>
+<tr>
+<td>父母宫</td>
+<td>癸卯</td>
+<td>天机[旺]、巨门[庙]</td>
+<td>天魁</td>
+<td>红鸾、空亡</td>
+</tr>
+<tr>
+<td>福德宫</td>
+<td>甲辰</td>
+<td>紫微[得]（化权）、天相[得]</td>
+<td>左辅（化科）、文曲[得]</td>
+<td>龙池、华盖</td>
+</tr>
+<tr>
+<td>田宅宫</td>
+<td>乙巳</td>
+<td>天梁[陷]（化禄）</td>
+<td>天钺</td>
+<td>恩光、天巫、月德、破碎</td>
+</tr>
+<tr>
+<td>官禄宫</td>
+<td>丙午</td>
+<td>七杀[旺]</td>
+<td>—</td>
+<td>台辅、天福、天哭、天虚</td>
+</tr>
+<tr>
+<td>交友宫</td>
+<td>丁未</td>
+<td>—（空宫）</td>
+<td>—</td>
+<td>天伤</td>
+</tr>
+<tr>
+<td>迁移宫</td>
+<td>戊申</td>
+<td>廉贞[庙]</td>
+<td>—</td>
+<td>解神、蜚廉</td>
+</tr>
+<tr>
+<td>疾厄宫</td>
+<td>己酉</td>
+<td>—（空宫）</td>
+<td>—</td>
+<td>天喜、咸池、天厨、天德、天刑、天使</td>
+</tr>
+<tr>
+<td>财帛宫</td>
+<td>庚戌</td>
+<td>破军[旺]</td>
+<td>右弼、文昌[陷]、铃星[庙]、陀罗[庙]</td>
+<td>凤阁、天官、天月、寡宿、年解</td>
+</tr>
+<tr>
+<td>子女宫</td>
+<td>辛亥</td>
+<td>天同[庙]</td>
+<td>禄存、地空、地劫</td>
+<td>天贵</td>
+</tr>
+<tr>
+<td>夫妻宫</td>
+<td>壬子</td>
+<td>武曲[旺]（化忌）、天府[庙]</td>
+<td>擎羊[陷]</td>
+<td>三台</td>
+</tr>
+<tr>
+<td>兄弟宫</td>
+<td>癸丑</td>
+<td>太阳[不]、太阴[庙]</td>
+<td>—</td>
+<td>天姚、天空</td>
+</tr>
+</tbody>
+</table>
+<h2 id="13">1.3 宫位三方四正索引</h2>
+<blockquote>
+<p>三方四正 = 本宫 + 对宫 + 三合宫（寅午戌 / 卯未亥 / 辰申子 / 巳酉丑），是判断宫位力量的核心框架。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>宫位组</th>
+<th>三合三方</th>
+<th>对宫</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>命宫组（寅午戌申）</td>
+<td>命宫贪狼、官禄七杀、财帛破军</td>
+<td>迁移廉贞</td>
+</tr>
+<tr>
+<td>父母组（卯未亥酉）</td>
+<td>父母机巨、交友空宫、子女天同</td>
+<td>疾厄空宫</td>
+</tr>
+<tr>
+<td>福德组（辰申子戌）</td>
+<td>福德紫微天相、迁移廉贞、夫妻武曲天府</td>
+<td>财帛破军</td>
+</tr>
+<tr>
+<td>田宅组（巳酉丑亥）</td>
+<td>田宅天梁、疾厄空宫、兄弟日月</td>
+<td>子女天同</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="_3">第二部分 命宫与身宫深解</h1>
+<h2 id="21">2.1 命宫主星：贪狼[平]</h2>
+<p>贪狼为十四主星中最「多面」的一颗——五行属木（兼水），为「正桃花」「多才多艺之星」，也是欲望与开创的象征。</p>
+<table>
+<thead>
+<tr>
+<th>面向</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>性格基底</strong></td>
+<td>聪明灵活、多才多艺、兴趣广泛、善交际、有审美与才艺天分；欲望强、求知欲旺，什么都想尝试</td>
+</tr>
+<tr>
+<td><strong>[平] 亮度</strong></td>
+<td>平势（不强不弱）——才具备但需努力开发，不能坐享；遇吉星则扬，遇煞星则杂</td>
+</tr>
+<tr>
+<td><strong>桃花属性</strong></td>
+<td>命宫贪狼 + 桃花星 → 异性缘佳、个人魅力强，也主艺术、娱乐、美学的天分</td>
+</tr>
+<tr>
+<td><strong>偏才特质</strong></td>
+<td>贪狼偏「杂学」「偏才」，与八字偏印、华盖呼应——喜欢钻研非主流的领域（玄学、艺术、哲理）</td>
+</tr>
+<tr>
+<td><strong>欲望与节制</strong></td>
+<td>贪狼是「欲望星」，好处是上进心强、热爱生活；坏处是易贪多、易分心、需学会聚焦</td>
+</tr>
+</tbody>
+</table>
+<h2 id="22">2.2 同宫星曜</h2>
+<table>
+<thead>
+<tr>
+<th>星曜</th>
+<th>亮度</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>火星</strong></td>
+<td>[庙]</td>
+<td>火星入庙同宫，是「火贪格」的核心。主爆发力、行动力、突发机遇，也主急躁、冲动、情绪起伏</td>
+</tr>
+<tr>
+<td><strong>天马</strong></td>
+<td>—</td>
+<td>主奔波、变动、外出发展、驿马；与贪狼同宫，加强「动中求财、外向开拓」的特质</td>
+</tr>
+</tbody>
+</table>
+<p><strong>命宫三剑客（贪狼+火星+天马）的综合效果</strong>：
+- <strong>爆发型开创者</strong>：有想法（贪狼）、有冲劲（火星）、愿意动（天马）——适合开创、业务、外勤、技术创业。
+- <strong>动中生财</strong>：财帛破军、官禄七杀配合，形成典型的「杀破狼」动态格局，人生少有一成不变。
+- <strong>双刃剑</strong>：火星庙旺带来机遇也带来急躁；贪狼平势+旬空+孤辰同宫，提示机遇与孤独并存、得地处需防落空。</p>
+<h2 id="23">2.3 命宫杂曜</h2>
+<table>
+<thead>
+<tr>
+<th>杂曜</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>旬空</strong></td>
+<td>命宫见旬空，主「有的东西抓不牢」——想法多但落实打折，或某些阶段有落空感；也主精神层面的超脱</td>
+</tr>
+<tr>
+<td><strong>孤辰</strong></td>
+<td>孤独星，主精神独立、不喜欢被束缚，也主六亲缘较淡、知音难觅</td>
+</tr>
+<tr>
+<td><strong>阴煞</strong></td>
+<td>暗中的小人、隐忧、精神压力——需注意心理健康与暗处的干扰</td>
+</tr>
+<tr>
+<td><strong>八座、天才、天寿、封诰</strong></td>
+<td>吉曜：八座主贵气、天才主才艺、天寿主长寿、封诰主名誉——Namespace 加分项</td>
+</tr>
+</tbody>
+</table>
+<h2 id="24">2.4 身宫</h2>
+<p>身宫与命宫同在寅（命身同宫），且身主为火星（与命宫星曜呼应）——<strong>性格外显与内在高度一致</strong>，是个「表里如一、自我意识强」的人。人生方向较早确立，且会主动塑造自己的形象与路径。</p>
+<hr />
+<h1 id="_4">第三部分 十二宫逐宫详解</h1>
+<h2 id="31">3.1 命宫（壬寅）— 贪狼[平] + 火星[庙] + 天马</h2>
+<p>详见第二部分。核心：<strong>多才多艺、开创变动、外热内略孤，爆发力强需聚焦</strong>。</p>
+<h2 id="32">3.2 父母宫（癸卯）— 天机[旺] + 巨门[庙] + 天魁</h2>
+<table>
+<thead>
+<tr>
+<th>面向</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>主星</strong></td>
+<td>天机主智慧、谋略、变动；巨门主口舌、疑虑、深刻——「机巨同宫」是著名的「聪明但多疑」组合</td>
+</tr>
+<tr>
+<td><strong>[旺][庙]</strong></td>
+<td>两星皆旺，主父母（或长辈）聪明、有能力、口才好，也主与长辈之间「智识上的互动」</td>
+</tr>
+<tr>
+<td><strong>天魁</strong></td>
+<td>贵人星（阳贵），主长辈贵人助力，逢凶化吉</td>
+</tr>
+<tr>
+<td><strong>红鸾、空亡</strong></td>
+<td>红鸾主姻缘喜事（在父母宫，主父母姻缘或家庭喜庆）；空亡主「有而难久」或长辈缘有距离</td>
+</tr>
+<tr>
+<td><strong>综合</strong></td>
+<td>与父母关系建立在「思想交流」上——彼此聪明但易有口舌争论；长辈中有贵人，但助力方式偏精神/智慧层面</td>
+</tr>
+</tbody>
+</table>
+<h2 id="33">3.3 福德宫（甲辰）— 紫微[得]化权 + 天相[得] + 左辅化科 + 文曲[得]</h2>
+<table>
+<thead>
+<tr>
+<th>面向</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>紫微[得]化权</strong></td>
+<td>帝星在福德宫化权——精神层面极有主见、有掌控欲，晚年有威望；内心的「王者意识」强</td>
+</tr>
+<tr>
+<td><strong>天相[得]</strong></td>
+<td>辅佐星，主稳重、有品味、重仪表</td>
+</tr>
+<tr>
+<td><strong>左辅化科</strong></td>
+<td>贵人星化科，主名声、助力、精神层面的贵人</td>
+</tr>
+<tr>
+<td><strong>文曲[得]</strong></td>
+<td>才艺、口才、文书、桃花（文曲也带一点桃花）</td>
+</tr>
+<tr>
+<td><strong>华盖</strong></td>
+<td>孤高、哲学、玄学、艺术——与八字华盖呼应，精神追求高</td>
+</tr>
+<tr>
+<td><strong>综合</strong></td>
+<td><strong>福德宫是此盘最亮的一宫</strong>——紫微化权+左辅化科+文曲+华盖，主精神生活丰富、有主见、有品味、有贵人、晚年声望佳。也主「精神上的孤独感」——内心世界丰富但少人真正理解</td>
+</tr>
+</tbody>
+</table>
+<h2 id="34">3.4 田宅宫（乙巳）— 天梁[陷]化禄 + 天钺</h2>
+<table>
+<thead>
+<tr>
+<th>面向</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>天梁[陷]化禄</strong></td>
+<td>荫星化禄——主不动产、长辈遗产、庇荫；但[陷]主力量打折，或产业来去、或是「名义上拥有、实际负担重」</td>
+</tr>
+<tr>
+<td><strong>天钺</strong></td>
+<td>贵人星（阴贵），主女性长辈/暗中贵人助力</td>
+</tr>
+<tr>
+<td><strong>月德、恩光、天巫</strong></td>
+<td>吉曜：月德主仁善、恩光主恩惠、天巫主遗产/继承</td>
+</tr>
+<tr>
+<td><strong>破碎</strong></td>
+<td>主破耗、不完整——置产过程中易有波折或装修维护的开销</td>
+</tr>
+<tr>
+<td><strong>综合</strong></td>
+<td>有置产缘与长辈庇荫，但天梁陷+破碎提示「房产易有波折或负担」；宜稳健置产、注意产权清晰</td>
+</tr>
+</tbody>
+</table>
+<h2 id="35">3.5 官禄宫（丙午）— 七杀[旺]</h2>
+<table>
+<thead>
+<tr>
+<th>面向</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>七杀[旺]</strong></td>
+<td>将星、行动星、开创星——主事业上独当一面、白手起家、适合性命交关或需要决断的行业</td>
+</tr>
+<tr>
+<td><strong>无辅星</strong></td>
+<td>孤军奋战之象，事业靠自己开拓，少有现成的平台或贵人提携</td>
+</tr>
+<tr>
+<td><strong>天哭、天虚</strong></td>
+<td>主精神上的劳碌、操心——事业过程「辛苦且费心神」</td>
+</tr>
+<tr>
+<td><strong>台辅、天福</strong></td>
+<td>小吉曜，主一定的地位与福分</td>
+</tr>
+<tr>
+<td><strong>综合</strong></td>
+<td>事业格局大（七杀旺），但需自己闯——与八字「建禄格+官杀缺」高度呼应：适合独立开创、技术、武职性质的行业，不宜依附体制</td>
+</tr>
+</tbody>
+</table>
+<h2 id="36">3.6 交友宫（丁未）— 空宫</h2>
+<table>
+<thead>
+<tr>
+<th>面向</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>空宫</strong></td>
+<td>借对宫（丑宫太阳太阴）或三方（卯机巨、亥天同）的星性——朋友类型多变，或贵人运不稳定</td>
+</tr>
+<tr>
+<td><strong>天伤</strong></td>
+<td>耗星，主朋友中有损耗、或被朋友拖累财务</td>
+</tr>
+<tr>
+<td><strong>综合</strong></td>
+<td>交友宜谨慎筛选——与八字「比劫旺、财轻被劫」呼应：<strong>不宜与朋友有财务纠葛</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="37">3.7 迁移宫（戊申）— 廉贞[庙]</h2>
+<table>
+<thead>
+<tr>
+<th>面向</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>廉贞[庙]</strong></td>
+<td>次桃花、官禄主、网络/科技星——主外出有魅力、人缘佳、适合向外发展；廉贞也主「感情与规则的纠缠」</td>
+</tr>
+<tr>
+<td><strong>解神</strong></td>
+<td>化解灾难之星，主逢凶化吉</td>
+</tr>
+<tr>
+<td><strong>蜚廉</strong></td>
+<td>小凶曜，主小人、口舌、暗是非</td>
+</tr>
+<tr>
+<td><strong>综合</strong></td>
+<td>外出发展有利，外地人缘好；但廉贞+蜚廉提示在外需注意人际关系的是非与情感纠葛</td>
+</tr>
+</tbody>
+</table>
+<h2 id="38">3.8 疾厄宫（己酉）— 空宫</h2>
+<table>
+<thead>
+<tr>
+<th>面向</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>空宫</strong></td>
+<td>借对宫（卯机巨）——健康上注意神经系统、肝胆、消化（机巨的象）</td>
+</tr>
+<tr>
+<td><strong>天刑</strong></td>
+<td>主刑克、手术、筋骨之伤，也主自律与法律意识</td>
+</tr>
+<tr>
+<td><strong>咸池</strong></td>
+<td>桃花星，主内分泌、生殖系统，也主情欲</td>
+</tr>
+<tr>
+<td><strong>天德、天厨、天喜、天使</strong></td>
+<td>吉曜为主，主有化解、有口福、有喜事</td>
+</tr>
+<tr>
+<td><strong>综合</strong></td>
+<td>健康总体有吉星护卫，但空宫+天刑+咸池提示注意肝胆、神经、内分泌方面；与八字「水木旺、火弱」的养生提示呼应</td>
+</tr>
+</tbody>
+</table>
+<h2 id="39">3.9 财帛宫（庚戌）— 破军[旺] + 铃星[庙] + 陀罗[庙] + 右弼 + 文昌[陷]</h2>
+<table>
+<thead>
+<tr>
+<th>面向</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>破军[旺]</strong></td>
+<td>破耗开创星——主「破旧立新」得财，财来财去、大开大合；适合创新、变革、工程、技术类求财</td>
+</tr>
+<tr>
+<td><strong>铃星[庙]、陀罗[庙]</strong></td>
+<td>煞星入庙——主求财过程中的竞争、压力、延迟与波折；但入庙也主「在压力中得财」</td>
+</tr>
+<tr>
+<td><strong>右弼</strong></td>
+<td>贵人星，主财务上有助力、有人帮衬</td>
+</tr>
+<tr>
+<td><strong>文昌[陷]</strong></td>
+<td>文书、合约星落陷——财务文书、契约需谨慎，防疏漏</td>
+</tr>
+<tr>
+<td><strong>凤阁、天官、天月、寡宿、年解</strong></td>
+<td>吉凶混杂，年解主化解</td>
+</tr>
+<tr>
+<td><strong>综合</strong></td>
+<td>财运格局大但波动——与八字「财轻被劫」呼应：<strong>靠专业技能/开创得财，忌投机</strong>。铃陀入庙主压力下得财，文昌陷主合约文书需仔细</td>
+</tr>
+</tbody>
+</table>
+<h2 id="310">3.10 子女宫（辛亥）— 天同[庙] + 禄存 + 地空 + 地劫</h2>
+<table>
+<thead>
+<tr>
+<th>面向</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>天同[庙]</strong></td>
+<td>福星入庙——主子女温和、有福气、性格好</td>
+</tr>
+<tr>
+<td><strong>禄存</strong></td>
+<td>财库星，主子女宫有「禄」——子女带来福禄，或子女宫有积蓄之意</td>
+</tr>
+<tr>
+<td><strong>地空、地劫</strong></td>
+<td>空劫双煞——主「有而难得」或「得而复失」，子女缘或子女发展上有波折、破耗</td>
+</tr>
+<tr>
+<td><strong>综合</strong></td>
+<td>子女特质温和有福，但空劫双煞提示子女缘需珍惜、或子女发展路径非传统；与八字「官杀全无、子女星弱」呼应——子女缘偏淡或较独立</td>
+</tr>
+</tbody>
+</table>
+<h2 id="311">3.11 夫妻宫（壬子）— 武曲[旺]化忌 + 天府[庙] + 擎羊[陷]</h2>
+<table>
+<thead>
+<tr>
+<th>面向</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>武曲[旺]化忌</strong></td>
+<td>财星化忌入夫妻宫——主配偶个性刚强、重实际，感情中易有「金钱/原则」的争执；化忌主执著、纠纷</td>
+</tr>
+<tr>
+<td><strong>天府[庙]</strong></td>
+<td>库星入庙——配偶有包容力、家境或理财能力不错，能稳住局面</td>
+</tr>
+<tr>
+<td><strong>擎羊[陷]</strong></td>
+<td>羊刃入陷——主争执、冲突、刑克；入陷力量稍减但仍有摩擦</td>
+</tr>
+<tr>
+<td><strong>综合</strong></td>
+<td><strong>这是全盘最需关注的宫位</strong>——刚星（武曲、擎羊）聚于夫妻宫又化忌，主婚姻中「两个强意志的碰撞」。与八字「子未害×2、财库坐比肩」高度呼应：<strong>宜晚婚、宜温和包容型配偶、宜充分沟通</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="312">3.12 兄弟宫（癸丑）— 太阳[不] + 太阴[庙]</h2>
+<table>
+<thead>
+<tr>
+<th>面向</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>太阳[不]</strong></td>
+<td>太阳失辉（夜间生人），主兄弟/同辈中男性缘较弱，或较辛苦</td>
+</tr>
+<tr>
+<td><strong>太阴[庙]</strong></td>
+<td>太阴入庙，主女性同辈缘佳、细腻体贴</td>
+</tr>
+<tr>
+<td><strong>天姚、天空</strong></td>
+<td>桃花星与空星——主同辈中有魅力但关系易虚</td>
+</tr>
+<tr>
+<td><strong>综合</strong></td>
+<td>兄弟姐妹缘有差异（女性缘佳于男性缘），宜保持适当距离</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="_5">第四部分 四化飞星分析</h1>
+<h2 id="41">4.1 本命四化（壬年）</h2>
+<table>
+<thead>
+<tr>
+<th>四化</th>
+<th>星曜</th>
+<th>落宫</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>化禄</strong></td>
+<td>天梁[陷]</td>
+<td>田宅宫</td>
+<td>荫星化禄落陷——有庇荫、置产缘，但力量打折或负担并存</td>
+</tr>
+<tr>
+<td><strong>化权</strong></td>
+<td>紫微[得]</td>
+<td>福德宫</td>
+<td>帝星化权——精神世界有主导欲、内心强大、晚年有威望</td>
+</tr>
+<tr>
+<td><strong>化科</strong></td>
+<td>左辅</td>
+<td>福德宫</td>
+<td>贵人化科——有名声、有精神贵人、声望佳</td>
+</tr>
+<tr>
+<td><strong>化忌</strong></td>
+<td>武曲[旺]</td>
+<td>夫妻宫</td>
+<td><strong>财星化忌入夫妻</strong>——婚姻/感情是终身功课，刚星执著易生争执</td>
+</tr>
+</tbody>
+</table>
+<p><strong>四化落宫的核心信息</strong>：化权、化科皆落福德宫——<strong>此人的力量与名声，最终体现在精神层面与晚年声望</strong>；化忌落夫妻宫——<strong>感情婚姻是一生需要修炼的课题</strong>。这与八字「印旺（精神）、财轻被劫、子未害（婚姻暗耗）」完全对应。</p>
+<h2 id="42-20262035">4.2 大限四化（丁未大限，2026–2035前后）</h2>
+<table>
+<thead>
+<tr>
+<th>四化</th>
+<th>星曜</th>
+<th>本命落宫</th>
+<th>大限落宫</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>化禄</td>
+<td>太阴[庙]</td>
+<td>兄弟宫（丑）</td>
+<td>大限子女宫</td>
+<td>同辈/女性缘带来财禄</td>
+</tr>
+<tr>
+<td>化权</td>
+<td>天同[庙]</td>
+<td>子女宫（亥）</td>
+<td>大限财帛宫</td>
+<td>福星化权于大限财——生活品质提升、财务活跃</td>
+</tr>
+<tr>
+<td>化科</td>
+<td>天机[旺]</td>
+<td>父母宫（卯）</td>
+<td>大限疾厄宫</td>
+<td>智慧用于健康/ troubleshooting</td>
+</tr>
+<tr>
+<td>化忌</td>
+<td>巨门[庙]</td>
+<td>父母宫（卯）</td>
+<td>大限疾厄宫</td>
+<td><strong>口舌是非、健康隐忧需注意</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>丁未大限命宫在未宫（本命交友宫，空宫），借对宫丑宫太阳太阴；大限命宫三方为未、亥（天同）、卯（机巨）、丑（日月）。<strong>大限期间巨门化忌落疾厄+父母宫，提示注意口舌是非与长辈健康，也提示「用智慧化解是非」</strong>。</p>
+</blockquote>
+<hr />
+<h1 id="_6">第五部分 格局体系</h1>
+<h2 id="51">5.1 核心格局</h2>
+<h3 id="_7">格局一：杀破狼（命宫贪狼 + 官禄七杀 + 财帛破军）</h3>
+<p>「杀破狼」是紫微斗数最著名的动态格局——七杀、破军、贪狼三星会于命宫三方四正。</p>
+<table>
+<thead>
+<tr>
+<th>特征</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>开创性</strong></td>
+<td>主人生多变动、不安于现状、白手起家、开创事业</td>
+</tr>
+<tr>
+<td><strong>动荡性</strong></td>
+<td>一生变动较大，适合动态行业（业务、技术革新、创业、军警）</td>
+</tr>
+<tr>
+<td><strong>成败</strong></td>
+<td>成则大器，败则波折——关键在于「是否能把开创力聚焦到稳定领域」</td>
+</tr>
+<tr>
+<td><strong>与八字互证</strong></td>
+<td>建禄格自立 + 官杀缺不喜约束 = 完全一致</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_8">格局二：火贪格（火星[庙] + 贪狼同宫）</h3>
+<table>
+<thead>
+<tr>
+<th>特征</th>
+<th>解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>爆发力</strong></td>
+<td>火贪格主「突然的机遇与爆发」——能在短时间内获得突破</td>
+</tr>
+<tr>
+<td><strong>条件</strong></td>
+<td>火星须入庙（此盘 [庙] ✅），贪狼不宜落陷（此盘 [平]，中等）</td>
+</tr>
+<tr>
+<td><strong>风险</strong></td>
+<td>火贪也主「暴起暴落」，机遇来时猛、去时也快，需守住成果</td>
+</tr>
+<tr>
+<td><strong>提示</strong></td>
+<td>命宫同时见旬空、孤辰——提示爆发时要防落空，机遇与孤独并存</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_9">格局三：命身同宫</h3>
+<p>命宫与身宫同在寅宫——性格与外在表现一致，自我意识强，人生方向早定，不容易被外界塑造。</p>
+<h2 id="52">5.2 格局综合评价</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评价</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>格局层次</strong></td>
+<td>中上——杀破狼+火贪格赋予开创力与爆发力，但贪狼[平]、命宫有旬空孤辰，格局有「折扣」</td>
+</tr>
+<tr>
+<td><strong>最亮宫位</strong></td>
+<td>福德宫（紫微化权+左辅化科+文曲+华盖）——精神世界与晚年声望是亮点</td>
+</tr>
+<tr>
+<td><strong>最需关注</strong></td>
+<td>夫妻宫（武曲化忌+擎羊）——婚姻感情是终身功课</td>
+</tr>
+<tr>
+<td><strong>财富模式</strong></td>
+<td>财帛破军+铃陀——大开大合、压力中得财，忌投机</td>
+</tr>
+<tr>
+<td><strong>事业模式</strong></td>
+<td>官禄七杀独守——独立开创、白手起家</td>
+</tr>
+<tr>
+<td><strong>人生主轴</strong></td>
+<td><strong>「动中求进、聚焦成事」</strong> —— 杀破狼的变动性需以「专业技能+稳定输出」来锚定</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="_10">第六部分 大限走势</h1>
+<h2 id="61-4">6.1 大限划分（金四局，阳男顺行，命宫寅起运4岁）</h2>
+<table>
+<thead>
+<tr>
+<th>大限</th>
+<th>岁数</th>
+<th>宫位</th>
+<th>主星</th>
+<th>大限四化要点</th>
+<th>走势研判</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一大限</td>
+<td>4–13</td>
+<td>命宫（寅）</td>
+<td>贪狼+火星+天马</td>
+<td>早年显露多才多艺、好动</td>
+<td>学习期，兴趣广泛但易分心</td>
+</tr>
+<tr>
+<td>第二大限</td>
+<td>14–23</td>
+<td>父母宫（卯）</td>
+<td>天机+巨门</td>
+<td>思想启蒙、口才训练</td>
+<td>求学/思辨期，与长辈有思想交流也有争论</td>
+</tr>
+<tr>
+<td>第三大限</td>
+<td>24–33</td>
+<td>福德宫（辰）</td>
+<td>紫微化权+天相+左辅化科</td>
+<td><strong>本命四化最亮宫位</strong></td>
+<td><strong>精神成长、贵人运、建立声望的好时期</strong></td>
+</tr>
+<tr>
+<td>第四大限</td>
+<td>34–43</td>
+<td>田宅宫（巳）</td>
+<td>天梁化禄</td>
+<td>置产、庇荫</td>
+<td>置产与家庭责任期，天梁陷需注意负担</td>
+</tr>
+<tr>
+<td>第五大限</td>
+<td>44–53</td>
+<td>官禄宫（午）</td>
+<td>七杀[旺]</td>
+<td><strong>事业开创的高峰期</strong></td>
+<td><strong>独当一面、事业突破——与八字丙午运（火）共振</strong></td>
+</tr>
+<tr>
+<td>第六大限</td>
+<td>54–63</td>
+<td>交友宫（未）</td>
+<td>空宫（借日月）</td>
+<td>丁未大限：巨门化忌</td>
+<td>当前大限——注意人际是非、口舌、健康（见下）</td>
+</tr>
+<tr>
+<td>第七大限</td>
+<td>64–73</td>
+<td>迁移宫（申）</td>
+<td>廉贞[庙]</td>
+<td>外出发展、外地人缘</td>
+<td>动中求财、向外拓展</td>
+</tr>
+<tr>
+<td>第八大限</td>
+<td>74–83</td>
+<td>疾厄宫（酉）</td>
+<td>空宫（借机巨）</td>
+<td>养生为主</td>
+<td>注意健康，安享</td>
+</tr>
+<tr>
+<td>第九大限</td>
+<td>84–93</td>
+<td>财帛宫（戌）</td>
+<td>破军+铃陀</td>
+<td>财务传承/打理</td>
+<td>财务大开大合，宜稳健</td>
+</tr>
+</tbody>
+</table>
+<h2 id="62-5463">6.2 当前大限（54–63岁，丁未）专项</h2>
+<blockquote>
+<p>你目前（2026年，54岁）正进入第六大限——交友宫（未宫，空宫借对宫太阳太阴）。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>大限命宫</strong></td>
+<td>未宫空宫，借丑宫太阳[不]太阴[庙]——主此阶段人际网络、同辈关系成为生活重心，但空宫提示「关系不稳定、需主动经营」</td>
+</tr>
+<tr>
+<td><strong>大限三方</strong></td>
+<td>未（命）、亥（天同庙+禄存+空劫）、卯（机巨）、丑（日月）——福星与智慧星为主，利精神生活与智力工作</td>
+</tr>
+<tr>
+<td><strong>大限四化</strong></td>
+<td>太阴化禄（子女）、天同化权（财帛）、天机化科（疾厄）、<strong>巨门化忌（疾厄/父母）</strong></td>
+</tr>
+<tr>
+<td><strong>需留意</strong></td>
+<td>①巨门化忌落疾厄+父母——口舌是非、长辈健康、自身消化/口腔方面 ②空宫+天伤——朋友财务纠葛 ③天同化权于大限财——生活品质与安逸感提升</td>
+</tr>
+<tr>
+<td><strong>策略</strong></td>
+<td>此十年以「稳」为主——稳人际、稳健康、稳财务；与八字「戊申运（51-60）财官到位」共振，事业仍有上升空间，但需防人际是非</td>
+</tr>
+</tbody>
+</table>
+<h2 id="63">6.3 大限与八字大运的呼应</h2>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>八字大运</th>
+<th>紫微大限</th>
+<th>共振结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>31–40</td>
+<td>丙午（火，大喜）</td>
+<td>34–43 田宅（天梁化禄）</td>
+<td><strong>事业起飞+置产有成</strong></td>
+</tr>
+<tr>
+<td>41–50</td>
+<td>丁未（火土，大喜）</td>
+<td>44–53 官禄（七杀旺）</td>
+<td><strong>事业巅峰期</strong></td>
+</tr>
+<tr>
+<td>51–60</td>
+<td>戊申（土金，喜）</td>
+<td>54–63 交友（空宫借日月）</td>
+<td>事业稳中有升，人际需经营</td>
+</tr>
+<tr>
+<td>61–70</td>
+<td>己酉（土金，喜）</td>
+<td>64–73 迁移（廉贞庙）</td>
+<td>向外拓展、晚年有声望</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>两术在「44–53岁事业巅峰」与「31–50岁整体黄金期」上完全一致，可信度较高。</p>
+</blockquote>
+<hr />
+<h1 id="20262031">第七部分 近年流年（2026–2031）</h1>
+<blockquote>
+<p>每年列出：八字流年干支喜忌 + 紫微流年命宫 + 流年四化落宫，给出综合研判。</p>
+</blockquote>
+<h2 id="71-2026-54">7.1 2026 丙午年（54岁）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>八字</strong></td>
+<td>丙午（火火）——用神到位，泄秀生财，事业有劲</td>
+</tr>
+<tr>
+<td><strong>紫微流年命宫</strong></td>
+<td>午宫（本命官禄宫，七杀[旺]）——事业主导年</td>
+</tr>
+<tr>
+<td><strong>流年四化</strong></td>
+<td>天同化禄（子女宫亥）、天机化权（田宅宫卯）、文昌化科（财帛宫戌）、<strong>廉贞化忌（迁移宫申 = 流年夫妻位）</strong></td>
+</tr>
+<tr>
+<td><strong>综合研判</strong></td>
+<td>事业上积极主动、有突破机会；但廉贞化忌冲流年夫妻位——<strong>感情/人际需谨慎</strong>，避免因情感或人际是非影响事业。宜专注事业、慎处理关系</td>
+</tr>
+</tbody>
+</table>
+<h2 id="72-2027-55">7.2 2027 丁未年（55岁）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>八字</strong></td>
+<td>丁未（火土）——火土相生，财库到位，大喜</td>
+</tr>
+<tr>
+<td><strong>紫微流年命宫</strong></td>
+<td>未宫（本命交友宫，空宫借日月）</td>
+</tr>
+<tr>
+<td><strong>流年四化</strong></td>
+<td>太阴化禄（迁移/丑）、天同化权（官禄/亥）、天机化科（疾厄/卯）、<strong>巨门化忌（疾厄/卯）</strong></td>
+</tr>
+<tr>
+<td><strong>综合研判</strong></td>
+<td><strong>财富与成果的高峰年</strong>（火土到位+天同化权于官禄）；但巨门化忌主口舌是非——慎言、防小人、注意健康。上半年佳，下半年守</td>
+</tr>
+</tbody>
+</table>
+<h2 id="73-2028-56">7.3 2028 戊申年（56岁）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>八字</strong></td>
+<td>戊申（土金）——财官相生，事业平台提升</td>
+</tr>
+<tr>
+<td><strong>紫微流年命宫</strong></td>
+<td>申宫（本命迁移宫，廉贞[庙]）——外出发展有利</td>
+</tr>
+<tr>
+<td><strong>流年四化</strong></td>
+<td>贪狼化禄（财帛/寅）、太阴化权（兄弟/丑）、右弼化科（子女/戌）、<strong>天机化忌（夫妻/卯）</strong></td>
+</tr>
+<tr>
+<td><strong>综合研判</strong></td>
+<td>财官得力、事业平台提升；紫微贪狼化禄主才艺财、交际得利。天机化忌在夫妻位——防计划变动与伴侣间误解。宜外出拓展</td>
+</tr>
+</tbody>
+</table>
+<h2 id="74-2029-57">7.4 2029 己酉年（57岁）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>八字</strong></td>
+<td>己酉（土金）——财官到位，喜</td>
+</tr>
+<tr>
+<td><strong>紫微流年命宫</strong></td>
+<td>酉宫（本命疾厄宫，空宫借机巨）</td>
+</tr>
+<tr>
+<td><strong>流年四化</strong></td>
+<td>武曲化禄（子女/子）、贪狼化权（疾厄/寅）、天梁化科（官禄/巳）、<strong>文曲化忌（交友/辰）</strong></td>
+</tr>
+<tr>
+<td><strong>综合研判</strong></td>
+<td>武曲化禄主财星得力——<strong>财务收益显著</strong>；天梁化科于官禄，事业有声望。文曲化忌防文书契约疏漏——签约、合同需仔细</td>
+</tr>
+</tbody>
+</table>
+<h2 id="75-2030-58">7.5 2030 庚戌年（58岁）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>八字</strong></td>
+<td>庚戌（金土）——庚金正官透，地位提升、责任加重</td>
+</tr>
+<tr>
+<td><strong>紫微流年命宫</strong></td>
+<td>戌宫（本命财帛宫，破军[旺]+铃陀）——财务主导年</td>
+</tr>
+<tr>
+<td><strong>流年四化</strong></td>
+<td>太阳化禄（子女/丑）、武曲化权（夫妻/子）、太阴化科（子女/丑）、<strong>天同化忌（兄弟/亥）</strong></td>
+</tr>
+<tr>
+<td><strong>综合研判</strong></td>
+<td>事业地位提升、责任加重（八字庚金正官）；紫微破军守财帛——财务大开大合。天同化忌主安逸受损——宜主动进取，不可松懈</td>
+</tr>
+</tbody>
+</table>
+<h2 id="76-2031-59">7.6 2031 辛亥年（59岁）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>八字</strong></td>
+<td>辛亥（金水）——水旺增印，转忌</td>
+</tr>
+<tr>
+<td><strong>紫微流年命宫</strong></td>
+<td>亥宫（本命子女宫，天同[庙]+禄存+空劫）</td>
+</tr>
+<tr>
+<td><strong>流年四化</strong></td>
+<td>巨门化禄（财帛/卯）、太阳化权（夫妻/丑）、文曲化科（疾厄/辰）、<strong>文昌化忌（父母/戌）</strong></td>
+</tr>
+<tr>
+<td><strong>综合研判</strong></td>
+<td>八字转忌（水旺）——宜守不宜攻；紫微巨门化禄主口才得利，但文昌化忌防文书失误。此年适合总结沉淀、处理文书事务需格外仔细</td>
+</tr>
+</tbody>
+</table>
+<h2 id="77">7.7 流年策略总表</h2>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>八字</th>
+<th>紫微关键</th>
+<th>策略</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026</td>
+<td>大喜</td>
+<td>廉贞化忌（感情/人际）</td>
+<td>专注事业，慎处理关系</td>
+</tr>
+<tr>
+<td>2027</td>
+<td>大喜</td>
+<td>巨门化忌（口舌/健康）</td>
+<td>财富高峰，慎言防小人</td>
+</tr>
+<tr>
+<td>2028</td>
+<td>喜</td>
+<td>贪狼化禄（才艺财）</td>
+<td>外出拓展，防计划变动</td>
+</tr>
+<tr>
+<td>2029</td>
+<td>喜</td>
+<td>武曲化禄（财星得力）</td>
+<td>财务收益佳，重合约细节</td>
+</tr>
+<tr>
+<td>2030</td>
+<td>喜</td>
+<td>破军守财帛</td>
+<td>地位提升，主动进取</td>
+</tr>
+<tr>
+<td>2031</td>
+<td>忌</td>
+<td>巨门化禄+文昌化忌</td>
+<td>守成为主，慎文书</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>2026–2030 是连续五年的干事窗口期</strong>——八字火土金喜用连续到位，紫微流年多见化禄化权。2031 辛亥转忌，宜提前布局防守。</p>
+</blockquote>
+<hr />
+<h1 id="_11">第八部分 综合结论</h1>
+<h2 id="81">8.1 命盘一句话</h2>
+<blockquote>
+<p><strong>命身同宫贪狼、杀破狼格局 + 福德宫紫微化权——开创变动、精神强大、声望在后；夫妻宫武曲化忌是终身功课。</strong></p>
+</blockquote>
+<h2 id="82">8.2 核心参数表</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>命宫</td>
+<td>贪狼[平]+火星[庙]+天马（寅宫）</td>
+</tr>
+<tr>
+<td>身宫</td>
+<td>与命宫同宫（寅）</td>
+</tr>
+<tr>
+<td>五行局</td>
+<td>金四局</td>
+</tr>
+<tr>
+<td>核心格局</td>
+<td>杀破狼 + 火贪格 + 命身同宫</td>
+</tr>
+<tr>
+<td>最亮宫位</td>
+<td>福德宫（紫微化权+左辅化科+文曲+华盖）</td>
+</tr>
+<tr>
+<td>最需关注</td>
+<td>夫妻宫（武曲化忌+擎羊）</td>
+</tr>
+<tr>
+<td>本命四化</td>
+<td>天梁禄（田宅）、紫微权（福德）、左辅科（福德）、武曲忌（夫妻）</td>
+</tr>
+<tr>
+<td>当前大限</td>
+<td>54–63岁 丁未大限（交友宫，巨门化忌需注意）</td>
+</tr>
+<tr>
+<td>黄金期</td>
+<td>44–53岁官禄大限 + 31–50岁八字火土运（双术共振）</td>
+</tr>
+<tr>
+<td>人生主轴</td>
+<td>动中求进、聚焦成事、精神升华</td>
+</tr>
+</tbody>
+</table>
+<h2 id="83">8.3 与八字合参的四点印证</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>八字</th>
+<th>紫微</th>
+<th>一致性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>性格</td>
+<td>建禄身旺、官杀缺、不喜拘束</td>
+<td>命身同宫贪狼、杀破狼、自主开创</td>
+<td>✅ 高度一致</td>
+</tr>
+<tr>
+<td>事业</td>
+<td>宜专业技术/自由职业</td>
+<td>官禄七杀独守、白手起家</td>
+<td>✅ 一致</td>
+</tr>
+<tr>
+<td>财富</td>
+<td>财轻被劫、忌投机</td>
+<td>财帛破军+铃陀、大开大合</td>
+<td>✅ 一致</td>
+</tr>
+<tr>
+<td>婚姻</td>
+<td>子未害×2、财库坐比肩</td>
+<td>夫妻武曲化忌+擎羊</td>
+<td>✅ 一致</td>
+</tr>
+</tbody>
+</table>
+<h2 id="84">8.4 行动建议（紫微视角）</h2>
+<table>
+<thead>
+<tr>
+<th>领域</th>
+<th>建议</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>事业</strong></td>
+<td>充分发挥杀破狼的开创力，选择能「独当一面」的领域；避开一成不变的岗位</td>
+</tr>
+<tr>
+<td><strong>爆发机遇</strong></td>
+<td>火贪格主突发机遇——机会来时果断抓住，但要建立「守成机制」防暴起暴落</td>
+</tr>
+<tr>
+<td><strong>聚焦</strong></td>
+<td>命宫贪狼兴趣太广，需「一专多长」——以一个主业为核心，其他为辅助</td>
+</tr>
+<tr>
+<td><strong>婚姻</strong></td>
+<td>夫妻宫是终身功课——晚婚、择温和包容型、充分沟通、必要时借助婚姻咨询</td>
+</tr>
+<tr>
+<td><strong>精神</strong></td>
+<td>福德宫是最大亮点——培养哲学/艺术/玄学等精神追求，晚年可望有声望</td>
+</tr>
+<tr>
+<td><strong>人际</strong></td>
+<td>交友宫空宫+天伤——慎选朋友、避免财务纠葛、保持适当边界</td>
+</tr>
+<tr>
+<td><strong>健康</strong></td>
+<td>疾厄宫注意肝胆、神经、内分泌——与八字养生建议一致</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><em>分析：WorkBuddy · 2026-12-01 · 数据源 iztro-py · 仅供文化研究参考</em></p></div></div>
+    <div class="disclaimer">⚠️ 本报告为传统术数文化的学术性结构分析，供文化研究参考，不构成对性格、运势的确定性判断，不用于医疗、法律、投资等重大决策。</div>
+    <footer>排盘与分析：WorkBuddy · 2026-12-01 · 数据源 lunar_python / iztro-py</footer>
+  </main>
+</div>
+<script>
+function switchTab(t){
+  document.getElementById('panel-b').classList.toggle('active', t==='b');
+  document.getElementById('panel-z').classList.toggle('active', t==='z');
+  document.getElementById('toc-b').style.display = t==='b'?'block':'none';
+  document.getElementById('toc-z').style.display = t==='z'?'block':'none';
+  document.getElementById('tab-b').classList.toggle('active', t==='b');
+  document.getElementById('tab-z').classList.toggle('active', t==='z');
+  window.scrollTo(0,0);
+}
+// 目录点击平滑滚动
+document.querySelectorAll('.toc a').forEach(function(a){
+  a.addEventListener('click', function(e){
+    var el=document.querySelector(this.getAttribute('href'));
+    if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth'});}
+  });
+});
+</script>
+</body>
+</html>
